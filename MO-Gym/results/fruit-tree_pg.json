@@ -1,0 +1,36 @@
+{
+  "env": "fruit-tree",
+  "display": "Fruit Tree (d=6)",
+  "M": 6,
+  "beta": 4.0,
+  "N": 48,
+  "T": 8,
+  "K": 6,
+  "steps_per_slot": 48,
+  "budget": {
+    "surface_probes": 48,
+    "uniform_probes": 48,
+    "surface_inner_steps": 2304,
+    "uniform_inner_steps": 2304,
+    "surface_steps_per_probe": 48,
+    "uniform_steps_per_probe": 48
+  },
+  "surface": {
+    "cv_nn": 0.44122269955341864,
+    "cv_vol": 7.746208066398334,
+    "mesh": 1.543087994572655,
+    "fill": 0.38658406241170046,
+    "igd": 0.18859676570695286,
+    "hv": 0.31939478301927976,
+    "eum": 3.8932940146143165
+  },
+  "uniform": {
+    "cv_nn": 0.45615174764836613,
+    "cv_vol": 2.4307612371640794,
+    "mesh": Infinity,
+    "fill": 0.5341378103271048,
+    "igd": 0.34281668387060593,
+    "hv": 0.3093952219313907,
+    "eum": 3.8932940146143165
+  }
+}

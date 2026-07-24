@@ -1,0 +1,36 @@
+{
+  "env": "resource-gathering",
+  "display": "Resource Gathering",
+  "M": 3,
+  "beta": 0.05,
+  "N": 28,
+  "T": 8,
+  "K": 6,
+  "steps_per_slot": 48,
+  "budget": {
+    "surface_probes": 28,
+    "uniform_probes": 28,
+    "surface_inner_steps": 1344,
+    "uniform_inner_steps": 1344,
+    "surface_steps_per_probe": 48,
+    "uniform_steps_per_probe": 48
+  },
+  "surface": {
+    "cv_nn": 0.10724417438853527,
+    "cv_vol": 0.31963898229117593,
+    "mesh": 1.1856580520398254,
+    "fill": 0.08209616051291985,
+    "igd": 0.03533666681510313,
+    "hv": 0.013704346717146763,
+    "eum": 0.28949709812211666
+  },
+  "uniform": {
+    "cv_nn": 0.8482326168223976,
+    "cv_vol": 0.891344579324139,
+    "mesh": Infinity,
+    "fill": 0.12594250052046327,
+    "igd": 0.04225633647731056,
+    "hv": 0.01254998272837401,
+    "eum": 0.29516987457831145
+  }
+}

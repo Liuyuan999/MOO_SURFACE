@@ -1,0 +1,36 @@
+{
+  "env": "four-room",
+  "display": "Four Room",
+  "M": 3,
+  "beta": 0.2,
+  "N": 28,
+  "T": 6,
+  "K": 5,
+  "steps_per_slot": 30,
+  "budget": {
+    "surface_probes": 28,
+    "uniform_probes": 28,
+    "surface_inner_steps": 840,
+    "uniform_inner_steps": 840,
+    "surface_steps_per_probe": 30,
+    "uniform_steps_per_probe": 30
+  },
+  "surface": {
+    "cv_nn": 0.24074766847483545,
+    "cv_vol": 1.051305493769532,
+    "mesh": 1.0210643833420225,
+    "fill": 0.031821390769268446,
+    "igd": 0.014776681230243923,
+    "hv": 0.001190541778001396,
+    "eum": 0.2572767210162579
+  },
+  "uniform": {
+    "cv_nn": 0.7085670407134632,
+    "cv_vol": 0.7792529939100489,
+    "mesh": Infinity,
+    "fill": 0.05622643296395191,
+    "igd": 0.019738973313358405,
+    "hv": 0.0013952666805040679,
+    "eum": 0.2582248127375565
+  }
+}

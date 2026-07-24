@@ -1,0 +1,44 @@
+
+### Quadratic testbed (M=3): surrogate error vs fill distance
+  p= 2 n=  6  h_d=0.4011  ||fhat-fpf||=5.3776e-01  ||psihat-psi||=1.9222e-01
+  p= 3 n= 10  h_d=0.2666  ||fhat-fpf||=2.6284e-01  ||psihat-psi||=1.1774e-01
+  p= 4 n= 15  h_d=0.1986  ||fhat-fpf||=1.3702e-01  ||psihat-psi||=4.3010e-02
+  p= 6 n= 28  h_d=0.1332  ||fhat-fpf||=6.7157e-02  ||psihat-psi||=2.1114e-02
+  p= 9 n= 55  h_d=0.0878  ||fhat-fpf||=3.6402e-02  ||psihat-psi||=7.2063e-03
+  p=14 n=120  h_d=0.0558  ||fhat-fpf||=1.7253e-02  ||psihat-psi||=1.5093e-03
+
+### Fruit Tree (d=6)  (M=6, gamma=0.99, beta=4.0)
+/Users/liuyuanjiang/Documents/SURF/.venv/lib/python3.11/site-packages/pygame/pkgdata.py:25: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_stream, resource_exists
+  MDP: 64 states, built in 0.1s
+  reference front: 806 pts in 0.3s
+  SURFACE: 48 design pts, Lloyd 60 iters, 2.2s
+  metrics: SURFACE {'cv_vol': 7.876901502674921, 'cv_nn': 0.4723522464433147, 'mesh': 1.6980756700079445, 'fill': 0.3868988567693397, 'igd': 0.1892890592370942, 'hv': 0.31735527356378024, 'eum': 3.8932940146143187}
+           uniform {'cv_vol': 2.7045048205715223, 'cv_nn': 0.4940885992765323, 'mesh': inf, 'fill': 0.46104415907274876, 'igd': 0.31789530545341027, 'hv': 0.36185822990714506, 'eum': 3.8932940146143187}
+
+### Resource Gathering  (M=3, gamma=0.96, beta=0.05)
+/Users/liuyuanjiang/Documents/SURF/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:231: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+/Users/liuyuanjiang/Documents/SURF/.venv/lib/python3.11/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+  MDP: 94 states, built in 0.0s
+  reference front: 499 pts in 4.2s
+  SURFACE: 28 design pts, Lloyd 38 iters, 1.1s
+  metrics: SURFACE {'cv_vol': 0.48202696688042695, 'cv_nn': 0.1374041183168919, 'mesh': 1.2745956711911326, 'fill': 0.07109914308157453, 'igd': 0.03536405480461234, 'hv': 0.013679183508788648, 'eum': 0.2903033896219747}
+           uniform {'cv_vol': 0.9113070178139832, 'cv_nn': 0.8400220408245334, 'mesh': inf, 'fill': 0.10059279625946986, 'igd': 0.039772119961364684, 'hv': 0.012775639824714928, 'eum': 0.2951698745796842}
+
+### Four Room  (M=3, gamma=0.95, beta=0.2)
+  MDP: 9473 states, built in 0.1s
+  reference front: 213 pts in 80.0s
+  SURFACE: 28 design pts, Lloyd 60 iters, 22.3s
+  metrics: SURFACE {'cv_vol': 1.0164110875933707, 'cv_nn': 0.259403693938746, 'mesh': 1.069170252367035, 'fill': 0.03182139056733446, 'igd': 0.01451496757010659, 'hv': 0.0011961012366937737, 'eum': 0.25738087575397944}
+           uniform {'cv_vol': 0.7516515902452774, 'cv_nn': 0.5777937587419604, 'mesh': inf, 'fill': 0.05305887189213402, 'igd': 0.018636849664293756, 'hv': 0.001419233863576167, 'eum': 0.2582248124957311}
+
+### Deep Sea Treasure  (M=2, gamma=0.98, beta=2.0)
+  MDP: 63 states, built in 0.0s
+  reference front: 203 pts in 1.4s
+  SURFACE: 15 design pts, Lloyd 60 iters, 0.6s
+  metrics: SURFACE {'cv_vol': 0.18503380482340007, 'cv_nn': 0.1825196248123025, 'mesh': 0.8410253826154084, 'fill': 0.6021129248195692, 'igd': 0.23081887356663905, 'hv': 63.27873509272129, 'eum': 2.101136491080807}
+           uniform {'cv_vol': 0.7772449552929044, 'cv_nn': 0.9531130953227182, 'mesh': inf, 'fill': 1.046380906587225, 'igd': 0.3101640669448144, 'hv': 61.49996689326848, 'eum': 2.0982772554128193}
+
+Done. Results in /Users/liuyuanjiang/Documents/SURF/Multi_objective_SURF/experiment/results

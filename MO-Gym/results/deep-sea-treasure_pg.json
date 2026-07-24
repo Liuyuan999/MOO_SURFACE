@@ -1,0 +1,36 @@
+{
+  "env": "deep-sea-treasure",
+  "display": "Deep Sea Treasure",
+  "M": 2,
+  "beta": 2.0,
+  "N": 15,
+  "T": 8,
+  "K": 6,
+  "steps_per_slot": 48,
+  "budget": {
+    "surface_probes": 15,
+    "uniform_probes": 15,
+    "surface_inner_steps": 720,
+    "uniform_inner_steps": 720,
+    "surface_steps_per_probe": 48,
+    "uniform_steps_per_probe": 48
+  },
+  "surface": {
+    "cv_nn": 0.10043455550396534,
+    "cv_vol": 0.0944234862654615,
+    "mesh": 0.6687783291954545,
+    "fill": 0.5509759087818201,
+    "igd": 0.23575500990143586,
+    "hv": 63.370756048500226,
+    "eum": 2.1019434465660387
+  },
+  "uniform": {
+    "cv_nn": 0.9531130953214709,
+    "cv_vol": 0.7772449552898967,
+    "mesh": Infinity,
+    "fill": 1.0463809066127476,
+    "igd": 0.3101640669434338,
+    "hv": 61.49996689334223,
+    "eum": 2.098277255415655
+  }
+}

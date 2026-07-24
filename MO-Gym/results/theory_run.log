@@ -1,0 +1,35 @@
+### convergence curves (M=3, exact vs surrogate)
+  exact  E_inf=-3.47e-18  R_inf=0.00e+00
+  surrog E_inf=8.63e-05  R_inf=7.56e-11
+### floor vs N
+  [floor M=2] N=  10 probes=  10  h_d=0.0784  recon_err=1.2637e-02
+  [floor M=2] N=  16 probes=  16  h_d=0.0471  recon_err=4.5494e-03
+  [floor M=2] N=  24 probes=  24  h_d=0.0306  recon_err=1.9349e-03
+  [floor M=2] N=  36 probes=  36  h_d=0.0202  recon_err=8.3561e-04
+  [floor M=2] N=  54 probes=  54  h_d=0.0133  recon_err=3.6441e-04
+  [floor M=2] N=  80 probes=  80  h_d=0.0089  recon_err=1.6402e-04
+  [floor M=2] N= 120 probes= 120  h_d=0.0059  recon_err=7.2285e-05
+  [floor M=2] N= 180 probes= 180  h_d=0.0039  recon_err=3.1947e-05
+  [floor M=3] N=  10 probes=  10  h_d=0.2707  recon_err=3.0329e-01
+  [floor M=3] N=  20 probes=  21  h_d=0.1615  recon_err=1.0950e-01
+  [floor M=3] N=  35 probes=  36  h_d=0.1160  recon_err=5.5507e-02
+  [floor M=3] N=  60 probes=  66  h_d=0.0810  recon_err=2.6573e-02
+  [floor M=3] N= 100 probes= 105  h_d=0.0624  recon_err=1.5890e-02
+  [floor M=3] N= 160 probes= 171  h_d=0.0470  recon_err=9.4254e-03
+  [floor M=3] N= 250 probes= 253  h_d=0.0386  recon_err=6.1784e-03
+### equidistribution
+  [equidist M=2] N=   8  cell-mass CV  single=0.318  best=0.312
+  [equidist M=2] N=  14  cell-mass CV  single=0.214  best=0.207
+  [equidist M=2] N=  22  cell-mass CV  single=0.335  best=0.216
+  [equidist M=2] N=  34  cell-mass CV  single=0.351  best=0.225
+  [equidist M=2] N=  50  cell-mass CV  single=0.365  best=0.260
+  [equidist M=2] N=  72  cell-mass CV  single=0.393  best=0.332
+  [equidist M=2] N= 100  cell-mass CV  single=0.462  best=0.357
+  [equidist M=3] N=   8  cell-mass CV  single=0.600  best=0.600
+  [equidist M=3] N=  14  cell-mass CV  single=0.452  best=0.437
+  [equidist M=3] N=  22  cell-mass CV  single=0.348  best=0.383
+  [equidist M=3] N=  34  cell-mass CV  single=0.435  best=0.449
+  [equidist M=3] N=  50  cell-mass CV  single=0.501  best=0.488
+  [equidist M=3] N=  72  cell-mass CV  single=0.480  best=0.418
+  [equidist M=3] N= 100  cell-mass CV  single=0.474  best=0.537
+wrote results/theory.json
