@@ -19,6 +19,8 @@ For the bi-objective setting ($M=2$), see our earlier work:
 **[SURF: Steering the Scalarization Weight to Uniformly Traverse the Pareto Front](https://arxiv.org/abs/2605.20619)**  
 Liuyuan Jiang, Chentong Huang, and Lisha Chen. *NeurIPS 2026.*
 
+Code and experiments: [MOO_Uniform_PF](https://github.com/Liuyuan999/MOO_Uniform_PF).
+
 SURF uses arc-length CDF reconstruction and inversion to adapt scalarization weights for uniform coverage of a one-dimensional PF. SURFACE builds on this geometric perspective to address general preference distribution matching, including higher-dimensional Pareto fronts.
 
 ## Installation
