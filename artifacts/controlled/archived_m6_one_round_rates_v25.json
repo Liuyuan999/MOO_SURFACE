@@ -1,0 +1,47 @@
+{
+  "schema_version": "archived-m6-one-round-rate-v25",
+  "status": "supplied-experimental-result",
+  "provenance": {
+    "archived_manuscript": "main_tchebysheff.tex, Table exp_rate_residuals_m236",
+    "external_chart_density_artifact": "m6-flat-rates-p2p7-seed7-v2.json",
+    "external_curved_mass_artifact": "m6-curved-mass-p2p5-seed7-v25.json",
+    "note": "Archived numerical values and protocol used for the reported figure."
+  },
+  "protocol": {
+    "benchmark": "dtlz2",
+    "objectives": 6,
+    "simplex_dimension": 5,
+    "tchebysheff_margin": 0.02,
+    "seed": 7,
+    "outer_updates": 1,
+    "density_damping_alpha": 1.0,
+    "inner_solver": "analytic reciprocal-ray chart",
+    "terminal_solver": "analytic reciprocal-ray chart",
+    "reconstruction": "local C6-Wendland/P2 partition of unity",
+    "transport": {
+      "family": "face-tangent Bernstein-Moser",
+      "degree": 5,
+      "collocation_points": {
+        "p2_p3": 16384,
+        "p4_p5": 32768
+      },
+      "rk4_flow_steps": 8,
+      "sobolev_regularization": 1e-10,
+      "linear_solver": "regularized_normal_equation_cholesky"
+    },
+    "curved_mass_quadrature_points_per_cell": 8,
+    "curved_mass_seed": 2007
+  },
+  "mesh_level": [2, 3, 4, 5],
+  "free_probes": [15, 50, 120, 246],
+  "cells": [32, 243, 1024, 3125],
+  "chart_c1_error": [2.17, 1.60, 1.04, 0.695],
+  "density_c0_error": [214.0, 161.0, 111.0, 84.2],
+  "curved_mass_residual": [0.715, 0.675, 0.501, 0.372],
+  "predicted_loglog_slope": -0.4,
+  "fitted_loglog_slopes": {
+    "chart_c1_error": -0.406,
+    "density_c0_error": -0.336,
+    "curved_mass_residual": -0.233
+  }
+}

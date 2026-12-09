@@ -1,0 +1,820 @@
+{
+  "normalization_reference": "results/mogym_v35/references/fruit_tree/m6/20260917T030209222548Z-fruit-m6-pf-area-reference-v35/reference.npz",
+  "reference_power": 19,
+  "rows": [
+    {
+      "area_weighted_igd": 0.11544491722805876,
+      "area_weighted_igd_by_scramble": [
+        0.11546432836367981,
+        0.11541895309442206,
+        0.1154438164190354,
+        0.11545257103509776
+      ],
+      "area_weighted_igd_standard_error": 9.620814952918655e-06,
+      "expected_samples_per_returned_point_per_scramble": 4161.015873015873,
+      "method": "balanced_sinkhorn",
+      "pf_area_fill_distance": 0.3979666860052297,
+      "pf_area_fill_distance_by_scramble": [
+        0.39768800894151396,
+        0.38986370114469354,
+        0.39930666883077426,
+        0.40500836510393706
+      ],
+      "pf_area_fill_distance_standard_error": 0.0031240574986418695,
+      "pf_area_mass_l1_residual": 0.15271779211050407,
+      "pf_area_mass_l1_residual_by_scramble": [
+        0.15264387408676588,
+        0.15113992603099577,
+        0.15335819926977978,
+        0.15372916905447492
+      ],
+      "pf_area_mass_l1_residual_standard_error": 0.0005721399807989638,
+      "pf_area_mass_rms_residual": 0.25233205234447603,
+      "pf_area_voronoi_cv": 0.25233205234447603,
+      "pf_area_voronoi_cv_by_scramble": [
+        0.2521992235086669,
+        0.2519751130924653,
+        0.2526874747584221,
+        0.2524663980183498
+      ],
+      "pf_area_voronoi_cv_standard_error": 0.00015530158339830882,
+      "pf_area_voronoi_max_reporting_status": "raw_diagnostic_excluded_from_fruit_tree_paper_reporting",
+      "pf_area_voronoi_residual": 0.9850519535553994,
+      "pf_area_voronoi_residual_by_scramble": [
+        0.9854669335934847,
+        0.9847006347672844,
+        0.984899168528177,
+        0.9851410773326514
+      ],
+      "pf_area_voronoi_residual_standard_error": 0.0001650554540921665,
+      "reference_samples_per_scramble": 524288,
+      "reference_samples_total": 2097152,
+      "reference_scrambles": 4,
+      "returned_count": 126,
+      "source_artifact": "results/mogym_v35/finite_oracle_design/fruit_tree/m6/20260918T071012265453Z-fruit-m6-finite-oracle-design-v39/p4-balanced_sinkhorn.npz",
+      "worst_cell_residual_resolution": "adequate_scouting",
+      "zero_sample_cells_by_scramble": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "area_weighted_igd": 0.11449391460061141,
+      "area_weighted_igd_by_scramble": [
+        0.11451240225675945,
+        0.11448209229787469,
+        0.1144909498458972,
+        0.11449021400191432
+      ],
+      "area_weighted_igd_standard_error": 6.48102662314526e-06,
+      "expected_samples_per_returned_point_per_scramble": 4161.015873015873,
+      "method": "sliced_rearrangement",
+      "pf_area_fill_distance": 0.3625156044149853,
+      "pf_area_fill_distance_by_scramble": [
+        0.3659942614919317,
+        0.36138880115119487,
+        0.3602483480804993,
+        0.36243100693631536
+      ],
+      "pf_area_fill_distance_standard_error": 0.0012422542907265456,
+      "pf_area_mass_l1_residual": 0.17339987559909864,
+      "pf_area_mass_l1_residual_by_scramble": [
+        0.1742432487384991,
+        0.17316687267040082,
+        0.17288784658689058,
+        0.173301534400604
+      ],
+      "pf_area_mass_l1_residual_standard_error": 0.0002940256958311778,
+      "pf_area_mass_rms_residual": 0.2623551189369896,
+      "pf_area_voronoi_cv": 0.2623551189369896,
+      "pf_area_voronoi_cv_by_scramble": [
+        0.26275416080334285,
+        0.26261106598310163,
+        0.2621523629359399,
+        0.26190288602557393
+      ],
+      "pf_area_voronoi_cv_standard_error": 0.00019798314398901772,
+      "pf_area_voronoi_max_reporting_status": "raw_diagnostic_excluded_from_fruit_tree_paper_reporting",
+      "pf_area_voronoi_residual": 0.9885398581906488,
+      "pf_area_voronoi_residual_by_scramble": [
+        0.9887180009934126,
+        0.9886136315705462,
+        0.9882291744406994,
+        0.9885986257579369
+      ],
+      "pf_area_voronoi_residual_standard_error": 0.00010690938109976518,
+      "reference_samples_per_scramble": 524288,
+      "reference_samples_total": 2097152,
+      "reference_scrambles": 4,
+      "returned_count": 126,
+      "source_artifact": "results/mogym_v35/finite_oracle_design/fruit_tree/m6/20260918T071012265453Z-fruit-m6-finite-oracle-design-v39/p4-sliced_rearrangement.npz",
+      "worst_cell_residual_resolution": "adequate_scouting",
+      "zero_sample_cells_by_scramble": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "area_weighted_igd": 0.193588767798737,
+      "area_weighted_igd_by_scramble": [
+        0.19361933861362243,
+        0.19357753523198135,
+        0.19356955319820898,
+        0.19358864415113522
+      ],
+      "area_weighted_igd_standard_error": 1.0916201418306101e-05,
+      "expected_samples_per_returned_point_per_scramble": 4161.015873015873,
+      "method": "uniform",
+      "pf_area_fill_distance": 0.3483609771500165,
+      "pf_area_fill_distance_by_scramble": [
+        0.3438567762046777,
+        0.3517943954374504,
+        0.3503003274328176,
+        0.34749240952512045
+      ],
+      "pf_area_fill_distance_standard_error": 0.0017462263248429614,
+      "pf_area_mass_l1_residual": 1.0354425353680572,
+      "pf_area_mass_l1_residual_by_scramble": [
+        1.0347207023655716,
+        1.0368272862465855,
+        1.034296161077692,
+        1.035925991782379
+      ],
+      "pf_area_mass_l1_residual_standard_error": 0.0005763738657345665,
+      "pf_area_mass_rms_residual": 1.4818206876303532,
+      "pf_area_voronoi_cv": 1.4818206876303532,
+      "pf_area_voronoi_cv_by_scramble": [
+        1.4815111879031855,
+        1.4835345841487895,
+        1.4800106211554664,
+        1.482226357313971
+      ],
+      "pf_area_voronoi_cv_standard_error": 0.0007345145728495519,
+      "pf_area_voronoi_max_reporting_status": "raw_diagnostic_excluded_from_fruit_tree_paper_reporting",
+      "pf_area_voronoi_residual": 5.436683741798243,
+      "pf_area_voronoi_residual_by_scramble": [
+        5.409488708884569,
+        5.42148694132841,
+        5.498405071585229,
+        5.417354245394762
+      ],
+      "pf_area_voronoi_residual_standard_error": 0.020723707321129086,
+      "reference_samples_per_scramble": 524288,
+      "reference_samples_total": 2097152,
+      "reference_scrambles": 4,
+      "returned_count": 126,
+      "source_artifact": "results/mogym_v35/finite_oracle_design/fruit_tree/m6/20260918T071012265453Z-fruit-m6-finite-oracle-design-v39/p4-uniform.npz",
+      "worst_cell_residual_resolution": "adequate_scouting",
+      "zero_sample_cells_by_scramble": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "area_weighted_igd": 0.09911821669048705,
+      "area_weighted_igd_by_scramble": [
+        0.09912999540090188,
+        0.09907836115308075,
+        0.0991513133372612,
+        0.09911319687070441
+      ],
+      "area_weighted_igd_standard_error": 1.540505463401664e-05,
+      "expected_samples_per_returned_point_per_scramble": 2080.5079365079364,
+      "method": "balanced_sinkhorn",
+      "pf_area_fill_distance": 0.3564072990125939,
+      "pf_area_fill_distance_by_scramble": [
+        0.35840392017414086,
+        0.3561157239008367,
+        0.3542172529769523,
+        0.3568922989984458
+      ],
+      "pf_area_fill_distance_standard_error": 0.0008709687486279906,
+      "pf_area_mass_l1_residual": 0.12026837022762689,
+      "pf_area_mass_l1_residual_by_scramble": [
+        0.12071215550593876,
+        0.11999807019284157,
+        0.12036328375923475,
+        0.11999997145249248
+      ],
+      "pf_area_mass_l1_residual_standard_error": 0.00017103946012231975,
+      "pf_area_mass_rms_residual": 0.19553538031973808,
+      "pf_area_voronoi_cv": 0.19553538031973808,
+      "pf_area_voronoi_cv_by_scramble": [
+        0.1953930844399946,
+        0.19570154186364913,
+        0.19510316051075954,
+        0.19594373446454902
+      ],
+      "pf_area_voronoi_cv_standard_error": 0.0001828990721054906,
+      "pf_area_voronoi_max_reporting_status": "raw_diagnostic_excluded_from_fruit_tree_paper_reporting",
+      "pf_area_voronoi_residual": 0.9826591924257742,
+      "pf_area_voronoi_residual_by_scramble": [
+        0.9832006016424983,
+        0.9825771801773654,
+        0.9822463134679743,
+        0.9826126744152589
+      ],
+      "pf_area_voronoi_residual_standard_error": 0.00019842775930195612,
+      "reference_samples_per_scramble": 524288,
+      "reference_samples_total": 2097152,
+      "reference_scrambles": 4,
+      "returned_count": 252,
+      "source_artifact": "results/mogym_v35/finite_oracle_design/fruit_tree/m6/20260918T071012265453Z-fruit-m6-finite-oracle-design-v39/p5-balanced_sinkhorn.npz",
+      "worst_cell_residual_resolution": "adequate_scouting",
+      "zero_sample_cells_by_scramble": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "area_weighted_igd": 0.09805556306827676,
+      "area_weighted_igd_by_scramble": [
+        0.09807247422861193,
+        0.09805685551602399,
+        0.09806494004116265,
+        0.09802798248730846
+      ],
+      "area_weighted_igd_standard_error": 9.730852275592365e-06,
+      "expected_samples_per_returned_point_per_scramble": 2080.5079365079364,
+      "method": "sliced_rearrangement",
+      "pf_area_fill_distance": 0.3196827776902198,
+      "pf_area_fill_distance_by_scramble": [
+        0.32467123115072877,
+        0.3172980373888087,
+        0.31641070277466904,
+        0.32035113944667265
+      ],
+      "pf_area_fill_distance_standard_error": 0.0018646902317208866,
+      "pf_area_mass_l1_residual": 0.16738154825676346,
+      "pf_area_mass_l1_residual_by_scramble": [
+        0.16714364491118178,
+        0.1676513695601435,
+        0.16771591460743587,
+        0.16701526394829266
+      ],
+      "pf_area_mass_l1_residual_standard_error": 0.00017686307997303615,
+      "pf_area_mass_rms_residual": 0.23179251248877325,
+      "pf_area_voronoi_cv": 0.23179251248877325,
+      "pf_area_voronoi_cv_by_scramble": [
+        0.23190870427928384,
+        0.23188993189653928,
+        0.23198355096133297,
+        0.23138786281793686
+      ],
+      "pf_area_voronoi_cv_standard_error": 0.0001363904100054608,
+      "pf_area_voronoi_max_reporting_status": "raw_diagnostic_excluded_from_fruit_tree_paper_reporting",
+      "pf_area_voronoi_residual": 0.9916076023160785,
+      "pf_area_voronoi_residual_by_scramble": [
+        0.9917751817669608,
+        0.9914229495424383,
+        0.9915274872192322,
+        0.9917047907356829
+      ],
+      "pf_area_voronoi_residual_standard_error": 8.064507466822286e-05,
+      "reference_samples_per_scramble": 524288,
+      "reference_samples_total": 2097152,
+      "reference_scrambles": 4,
+      "returned_count": 252,
+      "source_artifact": "results/mogym_v35/finite_oracle_design/fruit_tree/m6/20260918T071012265453Z-fruit-m6-finite-oracle-design-v39/p5-sliced_rearrangement.npz",
+      "worst_cell_residual_resolution": "adequate_scouting",
+      "zero_sample_cells_by_scramble": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "area_weighted_igd": 0.15664051287928069,
+      "area_weighted_igd_by_scramble": [
+        0.1565869197847663,
+        0.1566558719742331,
+        0.15667048943580644,
+        0.15664877032231692
+      ],
+      "area_weighted_igd_standard_error": 1.842756287924919e-05,
+      "expected_samples_per_returned_point_per_scramble": 2080.5079365079364,
+      "method": "uniform",
+      "pf_area_fill_distance": 0.3033567461043359,
+      "pf_area_fill_distance_by_scramble": [
+        0.30617718082893314,
+        0.29764520221065477,
+        0.30605332392224865,
+        0.303551277455507
+      ],
+      "pf_area_fill_distance_standard_error": 0.0019976227550893184,
+      "pf_area_mass_l1_residual": 1.0602417161925672,
+      "pf_area_mass_l1_residual_by_scramble": [
+        1.0600811611329395,
+        1.0600223951543026,
+        1.0608462596325112,
+        1.0600170488505152
+      ],
+      "pf_area_mass_l1_residual_standard_error": 0.00020203709031627114,
+      "pf_area_mass_rms_residual": 1.5787921835434287,
+      "pf_area_voronoi_cv": 1.5787921835434287,
+      "pf_area_voronoi_cv_by_scramble": [
+        1.5804287009874343,
+        1.5771385869430457,
+        1.5794218020701045,
+        1.5781796441731302
+      ],
+      "pf_area_voronoi_cv_standard_error": 0.000717878531428544,
+      "pf_area_voronoi_max_reporting_status": "raw_diagnostic_excluded_from_fruit_tree_paper_reporting",
+      "pf_area_voronoi_residual": 9.316791220955412,
+      "pf_area_voronoi_residual_by_scramble": [
+        9.43044600203036,
+        9.263233229392853,
+        9.310920868769857,
+        9.262564783628585
+      ],
+      "pf_area_voronoi_residual_standard_error": 0.03953989047083988,
+      "reference_samples_per_scramble": 524288,
+      "reference_samples_total": 2097152,
+      "reference_scrambles": 4,
+      "returned_count": 252,
+      "source_artifact": "results/mogym_v35/finite_oracle_design/fruit_tree/m6/20260918T071012265453Z-fruit-m6-finite-oracle-design-v39/p5-uniform.npz",
+      "worst_cell_residual_resolution": "adequate_scouting",
+      "zero_sample_cells_by_scramble": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "area_weighted_igd": 0.08748822090884387,
+      "area_weighted_igd_by_scramble": [
+        0.08752195383993755,
+        0.08748606348361909,
+        0.08748321376278115,
+        0.08746165254903772
+      ],
+      "area_weighted_igd_standard_error": 1.2495046946203604e-05,
+      "expected_samples_per_returned_point_per_scramble": 1134.8225108225108,
+      "method": "balanced_sinkhorn",
+      "pf_area_fill_distance": 0.3275734410940847,
+      "pf_area_fill_distance_by_scramble": [
+        0.3237567872382436,
+        0.32542039657576916,
+        0.3311392129351272,
+        0.3299773676271989
+      ],
+      "pf_area_fill_distance_standard_error": 0.0017723816122226094,
+      "pf_area_mass_l1_residual": 0.11288016701557704,
+      "pf_area_mass_l1_residual_by_scramble": [
+        0.11320905779794553,
+        0.11136609882325105,
+        0.11442917865502332,
+        0.11251633278608823
+      ],
+      "pf_area_mass_l1_residual_standard_error": 0.0006411177767142336,
+      "pf_area_mass_rms_residual": 0.1694299030754018,
+      "pf_area_voronoi_cv": 0.1694299030754018,
+      "pf_area_voronoi_cv_by_scramble": [
+        0.16925328672290033,
+        0.16841767773052518,
+        0.17023668009388696,
+        0.16981196775429472
+      ],
+      "pf_area_voronoi_cv_standard_error": 0.00039292239068239825,
+      "pf_area_voronoi_max_reporting_status": "raw_diagnostic_excluded_from_fruit_tree_paper_reporting",
+      "pf_area_voronoi_residual": 0.9846097975178312,
+      "pf_area_voronoi_residual_by_scramble": [
+        0.9847104143529288,
+        0.9846090183086358,
+        0.9843947642712376,
+        0.9847249931385224
+      ],
+      "pf_area_voronoi_residual_standard_error": 7.617615705227208e-05,
+      "reference_samples_per_scramble": 524288,
+      "reference_samples_total": 2097152,
+      "reference_scrambles": 4,
+      "returned_count": 462,
+      "source_artifact": "results/mogym_v35/finite_oracle_design/fruit_tree/m6/20260918T072533197902Z-fruit-m6-finite-oracle-design-p6-nohv-v39/p6-balanced_sinkhorn.npz",
+      "worst_cell_residual_resolution": "adequate_scouting",
+      "zero_sample_cells_by_scramble": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "area_weighted_igd": 0.08609004822841049,
+      "area_weighted_igd_by_scramble": [
+        0.08607442570939816,
+        0.08608022941078329,
+        0.08608970253609091,
+        0.08611583525736954
+      ],
+      "area_weighted_igd_standard_error": 9.154063968176841e-06,
+      "expected_samples_per_returned_point_per_scramble": 1134.8225108225108,
+      "method": "sliced_rearrangement",
+      "pf_area_fill_distance": 0.2806743351218531,
+      "pf_area_fill_distance_by_scramble": [
+        0.2807408128940426,
+        0.28290763330215274,
+        0.28045001724032814,
+        0.27859887705088887
+      ],
+      "pf_area_fill_distance_standard_error": 0.0008826987393134838,
+      "pf_area_mass_l1_residual": 0.16856903043757343,
+      "pf_area_mass_l1_residual_by_scramble": [
+        0.16860361031382692,
+        0.16890170146446032,
+        0.16762168517494824,
+        0.16914912479705824
+      ],
+      "pf_area_mass_l1_residual_standard_error": 0.0003348928052994666,
+      "pf_area_mass_rms_residual": 0.22204066998342697,
+      "pf_area_voronoi_cv": 0.22204066998342697,
+      "pf_area_voronoi_cv_by_scramble": [
+        0.22197771326018306,
+        0.22181245434132402,
+        0.22198150489171461,
+        0.22239100744048623
+      ],
+      "pf_area_voronoi_cv_standard_error": 0.00012324865455592713,
+      "pf_area_voronoi_max_reporting_status": "raw_diagnostic_excluded_from_fruit_tree_paper_reporting",
+      "pf_area_voronoi_residual": 0.9931705639831206,
+      "pf_area_voronoi_residual_by_scramble": [
+        0.9931503926018619,
+        0.9931537812573886,
+        0.9931996939378737,
+        0.9931783881353585
+      ],
+      "pf_area_voronoi_residual_standard_error": 1.1540927631104852e-05,
+      "reference_samples_per_scramble": 524288,
+      "reference_samples_total": 2097152,
+      "reference_scrambles": 4,
+      "returned_count": 462,
+      "source_artifact": "results/mogym_v35/finite_oracle_design/fruit_tree/m6/20260918T072533197902Z-fruit-m6-finite-oracle-design-p6-nohv-v39/p6-sliced_rearrangement.npz",
+      "worst_cell_residual_resolution": "adequate_scouting",
+      "zero_sample_cells_by_scramble": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "area_weighted_igd": 0.13196033330117052,
+      "area_weighted_igd_by_scramble": [
+        0.13195436667817648,
+        0.13197371807583785,
+        0.13193126922538767,
+        0.13198197922528004
+      ],
+      "area_weighted_igd_standard_error": 1.1284278571367995e-05,
+      "expected_samples_per_returned_point_per_scramble": 1134.8225108225108,
+      "method": "uniform",
+      "pf_area_fill_distance": 0.24685453869785887,
+      "pf_area_fill_distance_by_scramble": [
+        0.2461934210971621,
+        0.24906835098555624,
+        0.24750886804346306,
+        0.24464751466525403
+      ],
+      "pf_area_fill_distance_standard_error": 0.0009415033767033204,
+      "pf_area_mass_l1_residual": 1.0329081970957854,
+      "pf_area_mass_l1_residual_by_scramble": [
+        1.032982963272756,
+        1.0325213865290832,
+        1.0324134123608983,
+        1.0337150262204042
+      ],
+      "pf_area_mass_l1_residual_standard_error": 0.0002959444719793631,
+      "pf_area_mass_rms_residual": 1.6099126615766863,
+      "pf_area_voronoi_cv": 1.6099126615766863,
+      "pf_area_voronoi_cv_by_scramble": [
+        1.6064783642571343,
+        1.609664332050322,
+        1.611749949988451,
+        1.6117580000108378
+      ],
+      "pf_area_voronoi_cv_standard_error": 0.001246226580432154,
+      "pf_area_voronoi_max_reporting_status": "raw_diagnostic_excluded_from_fruit_tree_paper_reporting",
+      "pf_area_voronoi_residual": 15.884017898064993,
+      "pf_area_voronoi_residual_by_scramble": [
+        15.663967712373747,
+        15.892714419472547,
+        16.05792492460625,
+        15.921464535807427
+      ],
+      "pf_area_voronoi_residual_standard_error": 0.08172291511869992,
+      "reference_samples_per_scramble": 524288,
+      "reference_samples_total": 2097152,
+      "reference_scrambles": 4,
+      "returned_count": 462,
+      "source_artifact": "results/mogym_v35/finite_oracle_design/fruit_tree/m6/20260918T072533197902Z-fruit-m6-finite-oracle-design-p6-nohv-v39/p6-uniform.npz",
+      "worst_cell_residual_resolution": "adequate_scouting",
+      "zero_sample_cells_by_scramble": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "area_weighted_igd": 0.07090704385411738,
+      "area_weighted_igd_by_scramble": [
+        0.07092128178298907,
+        0.07091943178626989,
+        0.07087304048025092,
+        0.07091442136695963
+      ],
+      "area_weighted_igd_standard_error": 1.1426710709306433e-05,
+      "expected_samples_per_returned_point_per_scramble": 407.3721833721834,
+      "method": "laguerre_capacity",
+      "pf_area_fill_distance": 0.20334982810456773,
+      "pf_area_fill_distance_by_scramble": [
+        0.20728432049899329,
+        0.19671728131135247,
+        0.20312527526291774,
+        0.20627243534500747
+      ],
+      "pf_area_fill_distance_standard_error": 0.002381577985750668,
+      "pf_area_mass_l1_residual": 0.29407182744977345,
+      "pf_area_mass_l1_residual_by_scramble": [
+        0.29455756884933076,
+        0.29397670904662526,
+        0.29399198185164066,
+        0.29376105005149705
+      ],
+      "pf_area_mass_l1_residual_standard_error": 0.00017028166095276506,
+      "pf_area_mass_rms_residual": 0.3934341529400398,
+      "pf_area_voronoi_cv": 0.3934341529400398,
+      "pf_area_voronoi_cv_by_scramble": [
+        0.3940966222121925,
+        0.3927894546590021,
+        0.39331486334958904,
+        0.39353567153937574
+      ],
+      "pf_area_voronoi_cv_standard_error": 0.00027065313633882476,
+      "pf_area_voronoi_max_reporting_status": "raw_diagnostic_excluded_from_fruit_tree_paper_reporting",
+      "pf_area_voronoi_residual": 1.012123285557267,
+      "pf_area_voronoi_residual_by_scramble": [
+        1.0484931422290678,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pf_area_voronoi_residual_standard_error": 0.012123285557266938,
+      "reference_samples_per_scramble": 524288,
+      "reference_samples_total": 2097152,
+      "reference_scrambles": 4,
+      "returned_count": 1287,
+      "source_artifact": "results/mogym_v35/finite_oracle_laguerre/fruit_tree/m6/p8/20260918T080513757225Z-fruit-m6-finite-oracle-laguerre-local-step0p01-p8-v45/laguerre_capacity_finite_oracle.npz",
+      "worst_cell_residual_resolution": "adequate_scouting",
+      "zero_sample_cells_by_scramble": [
+        3,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "area_weighted_igd": 0.06944485554905988,
+      "area_weighted_igd_by_scramble": [
+        0.06946635081394392,
+        0.06947745242357801,
+        0.06942215522391015,
+        0.06941346373480742
+      ],
+      "area_weighted_igd_standard_error": 1.5878059822573208e-05,
+      "expected_samples_per_returned_point_per_scramble": 407.3721833721834,
+      "method": "sliced_rearrangement",
+      "pf_area_fill_distance": 0.24224355466309283,
+      "pf_area_fill_distance_by_scramble": [
+        0.23945836491361247,
+        0.23402754047744395,
+        0.2523188910552524,
+        0.24316942220606247
+      ],
+      "pf_area_fill_distance_standard_error": 0.0038473996105778357,
+      "pf_area_mass_l1_residual": 0.17065204182867538,
+      "pf_area_mass_l1_residual_by_scramble": [
+        0.16998476806964924,
+        0.17060822058670208,
+        0.1706760077855209,
+        0.17133917087282938
+      ],
+      "pf_area_mass_l1_residual_standard_error": 0.00027687170030245436,
+      "pf_area_mass_rms_residual": 0.2192759485181773,
+      "pf_area_voronoi_cv": 0.2192759485181773,
+      "pf_area_voronoi_cv_by_scramble": [
+        0.21920126049951227,
+        0.21888949841955882,
+        0.21919272583413865,
+        0.21982030931949945
+      ],
+      "pf_area_voronoi_cv_standard_error": 0.00019540058768442544,
+      "pf_area_voronoi_max_reporting_status": "raw_diagnostic_excluded_from_fruit_tree_paper_reporting",
+      "pf_area_voronoi_residual": 0.9946165946916824,
+      "pf_area_voronoi_residual_by_scramble": [
+        0.9945058917446118,
+        0.9946839497031986,
+        0.9945411486820416,
+        0.9947353886368778
+      ],
+      "pf_area_voronoi_residual_standard_error": 5.5223743272471114e-05,
+      "reference_samples_per_scramble": 524288,
+      "reference_samples_total": 2097152,
+      "reference_scrambles": 4,
+      "returned_count": 1287,
+      "source_artifact": "results/mogym_v35/finite_oracle_high_n_refined/fruit_tree/m6/p8/20260918T072616979571Z-fruit-m6-finite-oracle-high-n-refined-v41/sliced_finite_oracle.npz",
+      "worst_cell_residual_resolution": "adequate_scouting",
+      "zero_sample_cells_by_scramble": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "area_weighted_igd": 0.09974947102415054,
+      "area_weighted_igd_by_scramble": [
+        0.09969685816801227,
+        0.09979695613747919,
+        0.09976140761738253,
+        0.09974266217372812
+      ],
+      "area_weighted_igd_standard_error": 2.084024816095358e-05,
+      "expected_samples_per_returned_point_per_scramble": 407.3721833721834,
+      "method": "uniform",
+      "pf_area_fill_distance": 0.19772313733292785,
+      "pf_area_fill_distance_by_scramble": [
+        0.19715443079096212,
+        0.1974874803368984,
+        0.19722484608980406,
+        0.19902579211404675
+      ],
+      "pf_area_fill_distance_standard_error": 0.0004400913723684765,
+      "pf_area_mass_l1_residual": 1.0199225008475843,
+      "pf_area_mass_l1_residual_by_scramble": [
+        1.0184309314872557,
+        1.0205124255233629,
+        1.0199839497498775,
+        1.0207626966298413
+      ],
+      "pf_area_mass_l1_residual_standard_error": 0.000523011727073667,
+      "pf_area_mass_rms_residual": 1.568083010730566,
+      "pf_area_voronoi_cv": 1.568083010730566,
+      "pf_area_voronoi_cv_by_scramble": [
+        1.5657186172228332,
+        1.5680397267077264,
+        1.5707237821018518,
+        1.5678499168898525
+      ],
+      "pf_area_voronoi_cv_standard_error": 0.001025517606708249,
+      "pf_area_voronoi_max_reporting_status": "raw_diagnostic_excluded_from_fruit_tree_paper_reporting",
+      "pf_area_voronoi_residual": 13.954857649247163,
+      "pf_area_voronoi_residual_by_scramble": [
+        14.28438212336585,
+        13.625902313077674,
+        14.033062620041171,
+        13.876083540503956
+      ],
+      "pf_area_voronoi_residual_standard_error": 0.13817843835139312,
+      "reference_samples_per_scramble": 524288,
+      "reference_samples_total": 2097152,
+      "reference_scrambles": 4,
+      "returned_count": 1287,
+      "source_artifact": "results/mogym_v35/finite_oracle_high_n_refined/fruit_tree/m6/p8/20260918T072616979571Z-fruit-m6-finite-oracle-high-n-refined-v41/uniform.npz",
+      "worst_cell_residual_resolution": "adequate_scouting",
+      "zero_sample_cells_by_scramble": [
+        2,
+        2,
+        3,
+        2
+      ]
+    },
+    {
+      "area_weighted_igd": 0.05833701018271851,
+      "area_weighted_igd_by_scramble": [
+        0.058358132489241404,
+        0.05832829904660314,
+        0.05833041028914903,
+        0.05833119890588045
+      ],
+      "area_weighted_igd_standard_error": 7.067326574247037e-06,
+      "expected_samples_per_returned_point_per_scramble": 174.5880785880786,
+      "method": "sliced_rearrangement",
+      "pf_area_fill_distance": 0.1962288607385418,
+      "pf_area_fill_distance_by_scramble": [
+        0.19204924087111405,
+        0.18709938138178375,
+        0.20174858279981822,
+        0.20401823790145113
+      ],
+      "pf_area_fill_distance_standard_error": 0.003999566057518647,
+      "pf_area_mass_l1_residual": 0.18527321353776757,
+      "pf_area_mass_l1_residual_by_scramble": [
+        0.18521972758301442,
+        0.18517528362415928,
+        0.18513014132735264,
+        0.185567701616544
+      ],
+      "pf_area_mass_l1_residual_standard_error": 9.985151529047078e-05,
+      "pf_area_mass_rms_residual": 0.23602157160636963,
+      "pf_area_voronoi_cv": 0.23602157160636963,
+      "pf_area_voronoi_cv_by_scramble": [
+        0.23562358221278473,
+        0.2355637204267972,
+        0.23650801708499328,
+        0.23639096670090332
+      ],
+      "pf_area_voronoi_cv_standard_error": 0.00024851311158918555,
+      "pf_area_voronoi_max_reporting_status": "raw_diagnostic_excluded_from_fruit_tree_paper_reporting",
+      "pf_area_voronoi_residual": 0.9973741708230777,
+      "pf_area_voronoi_residual_by_scramble": [
+        0.9973842154478001,
+        0.9973788565882974,
+        0.9972570168061469,
+        0.9974765944500662
+      ],
+      "pf_area_voronoi_residual_standard_error": 4.503564692738508e-05,
+      "reference_samples_per_scramble": 524288,
+      "reference_samples_total": 2097152,
+      "reference_scrambles": 4,
+      "returned_count": 3003,
+      "source_artifact": "results/mogym_v35/finite_oracle_high_n_refined/fruit_tree/m6/p10/20260918T073123487768Z-fruit-m6-finite-oracle-p10-d24-refined-v42/sliced_finite_oracle.npz",
+      "worst_cell_residual_resolution": "adequate_scouting",
+      "zero_sample_cells_by_scramble": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "area_weighted_igd": 0.08010128342416478,
+      "area_weighted_igd_by_scramble": [
+        0.08015266961663252,
+        0.0800862138121208,
+        0.08007799311312724,
+        0.08008825715477859
+      ],
+      "area_weighted_igd_standard_error": 1.727174056523695e-05,
+      "expected_samples_per_returned_point_per_scramble": 174.5880785880786,
+      "method": "uniform",
+      "pf_area_fill_distance": 0.15527036965314406,
+      "pf_area_fill_distance_by_scramble": [
+        0.15335529096915726,
+        0.15652956284476996,
+        0.15498611813124144,
+        0.15621050666740752
+      ],
+      "pf_area_fill_distance_standard_error": 0.0007198234964784652,
+      "pf_area_mass_l1_residual": 0.9979936612800591,
+      "pf_area_mass_l1_residual_by_scramble": [
+        0.9981662495693723,
+        0.9972855729994187,
+        0.9983328043631423,
+        0.998190018188303
+      ],
+      "pf_area_mass_l1_residual_standard_error": 0.00023887754830433184,
+      "pf_area_mass_rms_residual": 1.501965410005527,
+      "pf_area_voronoi_cv": 1.501965410005527,
+      "pf_area_voronoi_cv_by_scramble": [
+        1.502007007489056,
+        1.5026478140259119,
+        1.500979648718746,
+        1.5022271697883944
+      ],
+      "pf_area_voronoi_cv_standard_error": 0.0003544536989176085,
+      "pf_area_voronoi_max_reporting_status": "raw_diagnostic_excluded_from_fruit_tree_paper_reporting",
+      "pf_area_voronoi_residual": 12.018052827242226,
+      "pf_area_voronoi_residual_by_scramble": [
+        12.447550541446157,
+        11.995541542326297,
+        11.828533565069439,
+        11.800585660127014
+      ],
+      "pf_area_voronoi_residual_standard_error": 0.14949486166270087,
+      "reference_samples_per_scramble": 524288,
+      "reference_samples_total": 2097152,
+      "reference_scrambles": 4,
+      "returned_count": 3003,
+      "source_artifact": "results/mogym_v35/finite_oracle_high_n_refined/fruit_tree/m6/p10/20260918T073123487768Z-fruit-m6-finite-oracle-p10-d24-refined-v42/uniform.npz",
+      "worst_cell_residual_resolution": "adequate_scouting",
+      "zero_sample_cells_by_scramble": [
+        10,
+        10,
+        9,
+        9
+      ]
+    }
+  ],
+  "scrambles": 4,
+  "seed": 97
+}

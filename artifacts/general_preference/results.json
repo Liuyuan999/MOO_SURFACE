@@ -1,0 +1,211 @@
+{
+  "profile": {
+    "center_pf": [
+      0.5968017283374704,
+      0.32552821545680194,
+      0.16276410772840097
+    ],
+    "center_weight": [
+      0.55,
+      0.3,
+      0.15
+    ],
+    "pf_diameter": 2.5686514908389406,
+    "sigma": 0.3852977236258411
+  },
+  "rows": [
+    {
+      "certificate": {
+        "heldout_divergence_error": 0.0,
+        "mass_defect": 1.4206504156579327,
+        "maximum_cell_condition": 1.0,
+        "maximum_face_drift": 0.0,
+        "minimum_orientation_ratio": 1.0
+      },
+      "cv_theta": 0.6328398416708013,
+      "method": "uniform",
+      "r_theta": 1.4206504156579327,
+      "rounds": [],
+      "target_mass_max": 0.037823343023383166,
+      "target_mass_min": 0.00019013976253733027,
+      "target_mass_total": 1.0000179860083507
+    },
+    {
+      "certificate": {
+        "cv_theta": 0.8436938974950197,
+        "heldout_divergence_error": 0.055882939595126135,
+        "mass_defect": 0.014975095533067417,
+        "maximum_cell_condition": 2.2637005496444558,
+        "maximum_face_drift": 5.551115123125783e-16,
+        "minimum_orientation_ratio": 0.3053124391145185,
+        "r_theta": 1.7617334816466181,
+        "round": 5,
+        "target_mass_max": 0.04315139389258988,
+        "target_mass_min": 1.3094738597833805e-05,
+        "target_mass_total": 0.9999839693000211
+      },
+      "cv_theta": 0.8436938974950197,
+      "method": "surface_uniform",
+      "r_theta": 1.7617334816466181,
+      "rounds": [
+        {
+          "cv_theta": 0.8423545936042689,
+          "heldout_divergence_error": 0.11525516240967804,
+          "mass_defect": 0.012129957959858384,
+          "maximum_cell_condition": 2.294787161168097,
+          "maximum_face_drift": 4.440892098500626e-16,
+          "minimum_orientation_ratio": 0.31364635876255675,
+          "r_theta": 1.7454040442042444,
+          "round": 1,
+          "target_mass_max": 0.042896234165511846,
+          "target_mass_min": 1.4044478282039942e-05,
+          "target_mass_total": 0.9999835879853163
+        },
+        {
+          "cv_theta": 0.8436709883123095,
+          "heldout_divergence_error": 0.059115985239822866,
+          "mass_defect": 0.01550397230263112,
+          "maximum_cell_condition": 2.2641680354495315,
+          "maximum_face_drift": 8.881784197001252e-16,
+          "minimum_orientation_ratio": 0.3054552489449244,
+          "r_theta": 1.7609236420279122,
+          "round": 2,
+          "target_mass_max": 0.04313874034291291,
+          "target_mass_min": 1.3104998654454122e-05,
+          "target_mass_total": 0.9999839691033782
+        },
+        {
+          "cv_theta": 0.8436935349900913,
+          "heldout_divergence_error": 0.05600902736843416,
+          "mass_defect": 0.014977237311383895,
+          "maximum_cell_condition": 2.263723366947661,
+          "maximum_face_drift": 6.661338147750939e-16,
+          "minimum_orientation_ratio": 0.3053121684442594,
+          "r_theta": 1.7617309009228235,
+          "round": 3,
+          "target_mass_max": 0.043151353558698764,
+          "target_mass_min": 1.3094622833524373e-05,
+          "target_mass_total": 0.9999839690514062
+        },
+        {
+          "cv_theta": 0.8436938752438431,
+          "heldout_divergence_error": 0.05588843122082077,
+          "mass_defect": 0.014975236180738927,
+          "maximum_cell_condition": 2.263701193722631,
+          "maximum_face_drift": 5.551115123125783e-16,
+          "minimum_orientation_ratio": 0.30531251986409386,
+          "r_theta": 1.7617305383594908,
+          "round": 4,
+          "target_mass_max": 0.04315134790448074,
+          "target_mass_min": 1.3094732363015644e-05,
+          "target_mass_total": 0.9999839693003685
+        },
+        {
+          "cv_theta": 0.8436938974950197,
+          "heldout_divergence_error": 0.055882939595126135,
+          "mass_defect": 0.014975095533067417,
+          "maximum_cell_condition": 2.2637005496444558,
+          "maximum_face_drift": 5.551115123125783e-16,
+          "minimum_orientation_ratio": 0.3053124391145185,
+          "r_theta": 1.7617334816466181,
+          "round": 5,
+          "target_mass_max": 0.04315139389258988,
+          "target_mass_min": 1.3094738597833805e-05,
+          "target_mass_total": 0.9999839693000211
+        }
+      ],
+      "target_mass_max": 0.04315139389258988,
+      "target_mass_min": 1.3094738597833805e-05,
+      "target_mass_total": 0.9999839693000211
+    },
+    {
+      "certificate": {
+        "cv_theta": 0.05952343700274933,
+        "heldout_divergence_error": 0.033616331350193374,
+        "mass_defect": 0.07982198279507657,
+        "maximum_cell_condition": 2.2139130312640303,
+        "maximum_face_drift": 1.7763568394002505e-15,
+        "minimum_orientation_ratio": 0.40599310715760517,
+        "r_theta": 0.13413966513841658,
+        "round": 5,
+        "target_mass_max": 0.017617050910996246,
+        "target_mass_min": 0.013544921461454584,
+        "target_mass_total": 1.001171827176576
+      },
+      "cv_theta": 0.05952343700274933,
+      "method": "SURFACE-focus",
+      "r_theta": 0.13413966513841658,
+      "rounds": [
+        {
+          "cv_theta": 0.05926774358138292,
+          "heldout_divergence_error": 0.024285296862693206,
+          "mass_defect": 0.06363381497671194,
+          "maximum_cell_condition": 2.1867112096624672,
+          "maximum_face_drift": 1.2212453270876722e-15,
+          "minimum_orientation_ratio": 0.40770609561350074,
+          "r_theta": 0.15528581311727185,
+          "round": 1,
+          "target_mass_max": 0.017577079698013816,
+          "target_mass_min": 0.01321197430393738,
+          "target_mass_total": 1.0010088247391806
+        },
+        {
+          "cv_theta": 0.05943338918011274,
+          "heldout_divergence_error": 0.03357926221048513,
+          "mass_defect": 0.07962038581041408,
+          "maximum_cell_condition": 2.2128720450465904,
+          "maximum_face_drift": 2.220446049250313e-15,
+          "minimum_orientation_ratio": 0.40602085648420444,
+          "r_theta": 0.13460577534681306,
+          "round": 2,
+          "target_mass_max": 0.017616929978444048,
+          "target_mass_min": 0.013537568103252209,
+          "target_mass_total": 1.0011672529422753
+        },
+        {
+          "cv_theta": 0.05952292321678632,
+          "heldout_divergence_error": 0.03362257328627183,
+          "mass_defect": 0.0798166715708506,
+          "maximum_cell_condition": 2.2139121352996955,
+          "maximum_face_drift": 1.7763568394002505e-15,
+          "minimum_orientation_ratio": 0.40599280671730925,
+          "r_theta": 0.13416276072811573,
+          "round": 3,
+          "target_mass_max": 0.017617056311413384,
+          "target_mass_min": 0.013544559427538004,
+          "target_mass_total": 1.0011717722968363
+        },
+        {
+          "cv_theta": 0.05952341614781493,
+          "heldout_divergence_error": 0.033616272078267784,
+          "mass_defect": 0.07982215852846863,
+          "maximum_cell_condition": 2.213912948504645,
+          "maximum_face_drift": 2.1094237467877974e-15,
+          "minimum_orientation_ratio": 0.4059931152832418,
+          "r_theta": 0.1341399247057058,
+          "round": 4,
+          "target_mass_max": 0.01761705061499531,
+          "target_mass_min": 0.013544917409734637,
+          "target_mass_total": 1.0011718278249262
+        },
+        {
+          "cv_theta": 0.05952343700274933,
+          "heldout_divergence_error": 0.033616331350193374,
+          "mass_defect": 0.07982198279507657,
+          "maximum_cell_condition": 2.2139130312640303,
+          "maximum_face_drift": 1.7763568394002505e-15,
+          "minimum_orientation_ratio": 0.40599310715760517,
+          "r_theta": 0.13413966513841658,
+          "round": 5,
+          "target_mass_max": 0.017617050910996246,
+          "target_mass_min": 0.013544921461454584,
+          "target_mass_total": 1.001171827176576
+        }
+      ],
+      "target_mass_max": 0.017617050910996246,
+      "target_mass_min": 0.013544921461454584,
+      "target_mass_total": 1.001171827176576
+    }
+  ],
+  "schema_version": "general-preference-m3-v1"
+}

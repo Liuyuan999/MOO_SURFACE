@@ -1,0 +1,165 @@
+{
+  "all_checks_satisfied": false,
+  "checks": {
+    "both_methods_without_certificate_warnings": false,
+    "surface_discrete_coverage_not_worse": true,
+    "surface_hv_within_tolerance": true,
+    "surface_igd_not_worse": true
+  },
+  "comparison_warnings": [
+    "both_methods_without_certificate_warnings"
+  ],
+  "generated_at": "2026-09-19T06:25:47.077405+00:00",
+  "interpretation": "matched frozen conditioned model and matched returned cardinality; evaluation work is reported separately and PF-area residual is unavailable",
+  "optimizer_decision": "results/continuous_rl_development/_analysis/20260917-minecart-gpi-optimizer-selection-v2/summary.json",
+  "rows": [
+    {
+      "all_checks_satisfied": true,
+      "certificate_warnings": [],
+      "checks": {
+        "both_ores_recovered": true,
+        "finite_returns": true,
+        "nondominated_policy_count": true,
+        "ore_policy_count": true,
+        "returned_count": true,
+        "solver_queries_successful": true,
+        "transport_certificate": true
+      },
+      "claim_scope": "single-seed frozen-conditioned-policy development; no PF-area claim",
+      "duplicate_return_vectors": 0,
+      "failed_solver_slots": 0,
+      "hypervolume": 507.683220091661,
+      "hypervolume_reference_point_raw_returns": [
+        -1.0,
+        -1.0,
+        -200.0
+      ],
+      "kl_temperature": 0.03,
+      "maximum_ore_1": 0.6864797858176703,
+      "maximum_ore_2": 0.688934730892179,
+      "mean_action_entropy": 1.4745541131479865,
+      "method": "uniform",
+      "nondominated_policies": 13,
+      "normalized_igd_to_official_front": 0.42933277386847585,
+      "normalized_max_fill_to_official_front": 0.5781559095112399,
+      "normalized_mean_distance_to_official_front": 0.49232869044655836,
+      "normalized_return_smooth_uniformity_eta20": 0.02814571371088236,
+      "normalized_return_space_spacing": 0.13272794795790344,
+      "normalized_return_uniformity": 0.10014175240583172,
+      "objective_ranges": [
+        0.6864797858176703,
+        0.688934730892179,
+        1.8816736691588651
+      ],
+      "occupied_returned_voronoi_cells": 6,
+      "occupied_returned_voronoi_fraction": 0.46153846153846156,
+      "official_front_discrete_coverage_r_inf": 3.55,
+      "official_front_discrete_entropy_evenness": 0.6015827621591326,
+      "official_front_size": 20,
+      "optimizer_model_sha256": "7a961a8120b4051cf6cd8fc44c47aa278ba65b9abe9a8305b38ee650703f945b",
+      "optimizer_suite": "repository://results/continuous_rl_development/minecart_gpi_preflight/_suites/minecart-gpi-ls-seed101-cuda-replay-v2",
+      "pf_area_residual": {
+        "reason": "Minecart has no frozen independent continuous PF-area measure",
+        "status": "not_available"
+      },
+      "policies_collecting_ore": 18,
+      "policy_query_action_selection": "kl_soft_gpi",
+      "returned_policies": 21,
+      "selected_optimizer": "gpi_ls",
+      "solver_slots_recorded": 21,
+      "status": "completed",
+      "transport": null,
+      "wall_time_seconds": 25.67392878199462,
+      "warning_only": true,
+      "work": {
+        "auxiliary_evaluations": 2016,
+        "environment_steps": 79933,
+        "gradient_steps": 0,
+        "objective_evaluations": 0,
+        "scalarized_solves": 21,
+        "terminal_solves": 21
+      }
+    },
+    {
+      "all_checks_satisfied": false,
+      "certificate_warnings": [
+        "transport_certificate"
+      ],
+      "checks": {
+        "both_ores_recovered": true,
+        "finite_returns": true,
+        "nondominated_policy_count": true,
+        "ore_policy_count": true,
+        "returned_count": true,
+        "solver_queries_successful": true,
+        "transport_certificate": false
+      },
+      "claim_scope": "single-seed frozen-conditioned-policy development; no PF-area claim",
+      "duplicate_return_vectors": 0,
+      "failed_solver_slots": 0,
+      "hypervolume": 516.0432979023633,
+      "hypervolume_reference_point_raw_returns": [
+        -1.0,
+        -1.0,
+        -200.0
+      ],
+      "kl_temperature": 0.03,
+      "maximum_ore_1": 0.6874013262544372,
+      "maximum_ore_2": 0.7042129740695046,
+      "mean_action_entropy": 1.497275108513509,
+      "method": "surface",
+      "nondominated_policies": 10,
+      "normalized_igd_to_official_front": 0.4205060009661879,
+      "normalized_max_fill_to_official_front": 0.5926861395297977,
+      "normalized_mean_distance_to_official_front": 0.4834428219702331,
+      "normalized_return_smooth_uniformity_eta20": 0.17898144461752521,
+      "normalized_return_space_spacing": 0.09555583521694186,
+      "normalized_return_uniformity": 0.24533147412390716,
+      "objective_ranges": [
+        0.6874013262544372,
+        0.7042129740695046,
+        2.035700595397857
+      ],
+      "occupied_returned_voronoi_cells": 7,
+      "occupied_returned_voronoi_fraction": 0.7,
+      "official_front_discrete_coverage_r_inf": 2.5,
+      "official_front_discrete_entropy_evenness": 0.760438117468745,
+      "official_front_size": 20,
+      "optimizer_model_sha256": "7a961a8120b4051cf6cd8fc44c47aa278ba65b9abe9a8305b38ee650703f945b",
+      "optimizer_suite": "repository://results/continuous_rl_development/minecart_gpi_preflight/_suites/minecart-gpi-ls-seed101-cuda-replay-v2",
+      "pf_area_residual": {
+        "reason": "Minecart has no frozen independent continuous PF-area measure",
+        "status": "not_available"
+      },
+      "policies_collecting_ore": 18,
+      "policy_query_action_selection": "kl_soft_gpi",
+      "returned_policies": 21,
+      "selected_optimizer": "gpi_ls",
+      "solver_slots_recorded": 108,
+      "status": "completed",
+      "transport": {
+        "maximum_cell_condition": 3.374928841724613,
+        "maximum_face_drift": 1.1102230246251565e-15,
+        "maximum_heldout_divergence_error": 2.719764921007878,
+        "maximum_low_high_mass_disagreement": 0.0,
+        "maximum_mass_defect": 0.11183153575110949,
+        "minimum_orientation_ratio": 0.18466832299021396,
+        "rounds": 5
+      },
+      "wall_time_seconds": 10578.535650507023,
+      "warning_only": true,
+      "work": {
+        "auxiliary_evaluations": 2016,
+        "environment_steps": 82487,
+        "gradient_steps": 0,
+        "objective_evaluations": 0,
+        "scalarized_solves": 111,
+        "terminal_solves": 18
+      }
+    }
+  ],
+  "schema_version": "minecart-conditioned-surface-development-v1",
+  "selected_optimizer": "gpi_ls",
+  "status": "completed",
+  "warning_only": true
+}

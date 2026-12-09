@@ -1,0 +1,128 @@
+[
+  {
+    "area_weighted_igd": 0.09973444008295408,
+    "area_weighted_igd_by_scramble": [
+      0.09974765505636868,
+      0.09972401531350285,
+      0.09976167532482377,
+      0.09970441463712103
+    ],
+    "area_weighted_igd_standard_error": 1.2670823235666653e-05,
+    "artifact": "uniform.npz",
+    "design_wall_time_seconds": 0.0,
+    "expected_samples_per_returned_point_per_scramble": 407.3721833721834,
+    "hypervolume_status": "not_computed_exact_6d_hv_is_not_scalable_and_not_the_resolution_question",
+    "method": "uniform",
+    "partition": 8,
+    "peak_rss_kib": 1214992,
+    "pf_area_fill_distance": 0.20043083634642647,
+    "pf_area_fill_distance_by_scramble": [
+      0.19979141999057848,
+      0.20470291110965858,
+      0.1976802300529776,
+      0.19954878423249126
+    ],
+    "pf_area_fill_distance_standard_error": 0.0015000924130429611,
+    "pf_area_mass_l1_residual": 1.0204929549276625,
+    "pf_area_mass_l1_residual_by_scramble": [
+      1.0207439070999746,
+      1.0199219082555928,
+      1.0206412498253976,
+      1.0206647545296843
+    ],
+    "pf_area_mass_l1_residual_standard_error": 0.0001916111023269022,
+    "pf_area_mass_rms_residual": 1.5679043122675922,
+    "pf_area_voronoi_cv": 1.5679043122675922,
+    "pf_area_voronoi_cv_by_scramble": [
+      1.5689123851052145,
+      1.567798882299753,
+      1.5671818271762135,
+      1.5677241544891876
+    ],
+    "pf_area_voronoi_cv_standard_error": 0.00036306196170610426,
+    "pf_area_voronoi_max_reporting_status": "raw_diagnostic_excluded_from_fruit_tree_paper_reporting",
+    "pf_area_voronoi_residual": 13.820453903971814,
+    "pf_area_voronoi_residual_by_scramble": [
+      13.974187241872041,
+      13.968830254798306,
+      13.638930796118048,
+      13.699867323098854
+    ],
+    "pf_area_voronoi_residual_standard_error": 0.08810090939657986,
+    "reference_samples_per_scramble": 524288,
+    "reference_samples_total": 2097152,
+    "reference_scrambles": 4,
+    "returned_count": 1287,
+    "shared_evaluation_wall_time_seconds": 116.28772467095405,
+    "worst_cell_residual_resolution": "adequate_scouting",
+    "zero_sample_cells_by_scramble": [
+      3,
+      3,
+      3,
+      2
+    ]
+  },
+  {
+    "area_weighted_igd": 0.06944775458178373,
+    "area_weighted_igd_by_scramble": [
+      0.0694728552296915,
+      0.06937862392964689,
+      0.06947916811777226,
+      0.06946037105002426
+    ],
+    "area_weighted_igd_standard_error": 2.3372125677862834e-05,
+    "artifact": "sliced_finite_oracle.npz",
+    "design_wall_time_seconds": 0.8829030231572688,
+    "expected_samples_per_returned_point_per_scramble": 407.3721833721834,
+    "hypervolume_status": "not_computed_exact_6d_hv_is_not_scalable_and_not_the_resolution_question",
+    "method": "sliced_finite_oracle",
+    "partition": 8,
+    "peak_rss_kib": 1214992,
+    "pf_area_fill_distance": 0.24686508004308286,
+    "pf_area_fill_distance_by_scramble": [
+      0.2322102566881618,
+      0.24911086813690744,
+      0.24177017392426092,
+      0.2643690214230012
+    ],
+    "pf_area_fill_distance_standard_error": 0.006783272587264028,
+    "pf_area_mass_l1_residual": 0.1705652856399862,
+    "pf_area_mass_l1_residual_by_scramble": [
+      0.17073991162986904,
+      0.17008219571061478,
+      0.17135273421913672,
+      0.1700863010003243
+    ],
+    "pf_area_mass_l1_residual_standard_error": 0.00030459969167757135,
+    "pf_area_mass_rms_residual": 0.2194310479404489,
+    "pf_area_voronoi_cv": 0.2194310479404489,
+    "pf_area_voronoi_cv_by_scramble": [
+      0.2197798901817884,
+      0.21925483400201523,
+      0.220178824967172,
+      0.21851064261081996
+    ],
+    "pf_area_voronoi_cv_standard_error": 0.0003604463337245089,
+    "pf_area_voronoi_max_reporting_status": "raw_diagnostic_excluded_from_fruit_tree_paper_reporting",
+    "pf_area_voronoi_residual": 0.9947725356794377,
+    "pf_area_voronoi_residual_by_scramble": [
+      0.9943820679186627,
+      0.9951193064204774,
+      0.9949210076332048,
+      0.9946677607454059
+    ],
+    "pf_area_voronoi_residual_standard_error": 0.00015961848444094254,
+    "reference_samples_per_scramble": 524288,
+    "reference_samples_total": 2097152,
+    "reference_scrambles": 4,
+    "returned_count": 1287,
+    "shared_evaluation_wall_time_seconds": 116.28772467095405,
+    "worst_cell_residual_resolution": "adequate_scouting",
+    "zero_sample_cells_by_scramble": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+]

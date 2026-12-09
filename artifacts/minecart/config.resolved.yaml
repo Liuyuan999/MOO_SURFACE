@@ -1,0 +1,54 @@
+admission:
+  maximum_face_drift: 1.0e-08
+  maximum_heldout_divergence_error: 0.5
+  maximum_hv_fractional_loss: 0.02
+  maximum_transport_mass_defect: 0.1
+  minimum_nondominated_policies: 3
+  minimum_ore_collecting_policies: 3
+benchmark: minecart_gpi_conditioned_surface
+device: cuda
+evaluation:
+  common_random_evaluation_seeds: true
+  episodes_per_weight: 96
+  hypervolume_reference_point:
+  - -1.0
+  - -1.0
+  - -200.0
+  pf_area_reference: unavailable
+  seed_base: 860000
+expected_returned_policies: 21
+implementation_status: matched_query_budget_kl_soft_gpi_warning_only_diagnostics
+methods:
+- uniform
+- surface
+objectives: 3
+optimizer_decision:
+  path: results/continuous_rl_development/_analysis/20260917-minecart-gpi-optimizer-selection-v2/summary.json
+  required_status: approved_for_conditioned_surface_preflight
+output_root: results/continuous_rl_development/minecart_conditioned_surface
+policy_query:
+  kind: kl_to_uniform_soft_gpi
+  kl_temperature: 0.03
+suite_name: minecart-kl-beta0p03-matched-query-warning-only-seed101-v5
+surface:
+  alpha: 0.3
+  cache_level: 20
+  delta: 0.0
+  density_normalization_samples: 8192
+  density_representation: continuous_reconstruction
+  matched_inner_steps_per_returned_point: 96
+  partitions: 5
+  reconstruction_stencil: 18
+  reconstruction_support_multiple: 3.0
+  rounds: 5
+  transport:
+    backend: torch
+    batch_size: 65536
+    certificate_samples_high: 32
+    certificate_samples_low: 16
+    certificate_subdivisions: 6
+    collocation_points: 131072
+    degree: 12
+    device: cuda
+    flow_steps: 144
+    regularization: 1.0e-10

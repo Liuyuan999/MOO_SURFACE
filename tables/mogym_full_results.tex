@@ -1,0 +1,54 @@
+\begin{table}[t]
+\centering
+\scriptsize
+\renewcommand{\arraystretch}{1.06}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}l|r|r|r|r|r|r|r@{}}
+\toprule
+Metric
+& SMS-EMOA
+& NSGA-III
+& MOEA/D
+& MOEA/D-AWA
+& UMOD
+& Uniform
+& SURFACE \\
+\midrule
+
+\multicolumn{8}{@{}l}{\textit{Deep Sea Treasure}} \\
+$\mathcal R_{\vartheta}\downarrow$
+& $.943\pm.379$ & $.838\pm.279$ & $1.296\pm.201$ & $1.156\pm.299$ & $1.138\pm.371$ & $1.069$ & $\mathbf{.249}$\\
+$\mathrm{IGD}\downarrow$
+& $.346\pm.038$ & $.335\pm.030$ & $.416\pm.056$ & $.387\pm.067$ & $.383\pm.071$ & $.077$ & $\mathbf{.026}$\\
+Fill$\downarrow$
+& $.822\pm.086$ & $.797\pm.072$ & $.945\pm.079$ & $.895\pm.104$ & $.883\pm.120$ & $.255$ & $\mathbf{.105}$\\
+HV$\uparrow$
+& $1.031\pm.178$ & $\mathbf{1.093\pm.142}$ & $.812\pm.131$ & $.909\pm.187$ & $.911\pm.208$ & $1.041$ & $1.043$\\
+
+\midrule
+\multicolumn{8}{@{}l}{\textit{Resource Gathering}} \\
+$\mathcal R_{\vartheta}\downarrow$
+& $1.806\pm.055$ & $1.848\pm.052$ & $1.830\pm.042$ & $1.783\pm.117$ & $1.848\pm.053$ & $.454$ & $\mathbf{.392}$\\
+$\mathrm{IGD}\downarrow$
+& $2.808\pm.054$ & $1.961\pm.732$ & $4.722\pm1.119$ & $1.216\pm.245$ & $4.447\pm1.846$ & $.095$ & $\mathbf{.083}$\\
+Fill$\downarrow$
+& $3.288\pm.037$ & $2.377\pm.800$ & $5.289\pm1.236$ & $1.623\pm.249$ & $4.956\pm1.891$ & $.200$ & $\mathbf{.154}$\\
+HV$\uparrow$
+& $1.174\pm.243$ & $.951\pm.331$ & $1.057\pm.154$ & $\mathbf{1.279\pm.084}$ & $1.150\pm.250$ & $.114$ & $.114$\\
+
+\midrule
+\multicolumn{8}{@{}l}{\textit{Fruit Tree}} \\
+$\mathcal R_{\vartheta}\downarrow$
+& $1.485\pm.141$ & $1.258\pm.047$ & $.956\pm.028$ & $1.138\pm.061$ & $1.254\pm.087$ & $1.023$ & $\mathbf{.943}$\\
+$\mathrm{IGD}\downarrow$
+& $.377\pm.032$ & $.262\pm.014$ & $.263\pm.010$ & $.284\pm.017$ & $.307\pm.015$ & $.255$ & $\mathbf{.249}$\\
+Fill$\downarrow$
+& $.642\pm.045$ & $.662\pm.008$ & $.787\pm.092$ & $.556\pm.141$ & $.637\pm.064$ & $.392$ & $\mathbf{.381}$\\
+HV$\uparrow$
+& $.035\pm.006$ & $.069\pm.002$ & $\mathbf{.078\pm.002}$ & $.078\pm.002$ & $.059\pm.005$ & $.068$ & $.069$\\
+\bottomrule
+\end{tabular}%
+}
+\caption{MO-Gym policy results. $\mathcal R_{\vartheta}$ is the independently evaluated PF-area target-mass imbalance, and Fill is the PF-area fill distance. Stochastic entries are mean $\pm$ sample standard deviation over five seeds; Uniform and SURFACE are deterministic. Bold marks the best mean in each row.}
+\label{tab:mogym_combined_rewrite}
+\end{table}

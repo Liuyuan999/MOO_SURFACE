@@ -1,0 +1,54 @@
+{
+  "claim_scope": "single-seed frozen-conditioned-policy development; no PF-area claim",
+  "duplicate_return_vectors": 0,
+  "failed_solver_slots": 0,
+  "hypervolume": 507.683220091661,
+  "hypervolume_reference_point_raw_returns": [
+    -1.0,
+    -1.0,
+    -200.0
+  ],
+  "kl_temperature": 0.03,
+  "maximum_ore_1": 0.6864797858176703,
+  "maximum_ore_2": 0.688934730892179,
+  "mean_action_entropy": 1.4745541131479865,
+  "method": "uniform",
+  "nondominated_policies": 13,
+  "normalized_igd_to_official_front": 0.42933277386847585,
+  "normalized_max_fill_to_official_front": 0.5781559095112399,
+  "normalized_mean_distance_to_official_front": 0.49232869044655836,
+  "normalized_return_smooth_uniformity_eta20": 0.02814571371088236,
+  "normalized_return_space_spacing": 0.13272794795790344,
+  "normalized_return_uniformity": 0.10014175240583172,
+  "objective_ranges": [
+    0.6864797858176703,
+    0.688934730892179,
+    1.8816736691588651
+  ],
+  "occupied_returned_voronoi_cells": 6,
+  "occupied_returned_voronoi_fraction": 0.46153846153846156,
+  "official_front_discrete_coverage_r_inf": 3.55,
+  "official_front_discrete_entropy_evenness": 0.6015827621591326,
+  "official_front_size": 20,
+  "optimizer_model_sha256": "7a961a8120b4051cf6cd8fc44c47aa278ba65b9abe9a8305b38ee650703f945b",
+  "optimizer_suite": "repository://results/continuous_rl_development/minecart_gpi_preflight/_suites/minecart-gpi-ls-seed101-cuda-replay-v2",
+  "pf_area_residual": {
+    "reason": "Minecart has no frozen independent continuous PF-area measure",
+    "status": "not_available"
+  },
+  "policies_collecting_ore": 18,
+  "policy_query_action_selection": "kl_soft_gpi",
+  "returned_policies": 21,
+  "selected_optimizer": "gpi_ls",
+  "solver_slots_recorded": 21,
+  "transport": null,
+  "wall_time_seconds": 25.67392878199462,
+  "work": {
+    "auxiliary_evaluations": 2016,
+    "environment_steps": 79933,
+    "gradient_steps": 0,
+    "objective_evaluations": 0,
+    "scalarized_solves": 21,
+    "terminal_solves": 21
+  }
+}

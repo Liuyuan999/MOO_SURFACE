@@ -1,0 +1,29 @@
+{
+  "artifact_status": "registered_manuscript_result_not_reproduced_in_this_repository",
+  "source": "archived immutable experiment artifact",
+  "original_artifact_name": "m3-level10-kappa-dense-0-to-5-seed7-v4.json",
+  "original_artifact_available_in_repository": false,
+  "domain": "full_standard_simplex_Delta_3",
+  "method_roles": {
+    "uniform": "matched_fixed_preference_control",
+    "surface": "proposed_method",
+    "oracle_j": "analytic_control_diagnostic_not_general_baseline"
+  },
+  "kappa": [0.0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 4.0, 5.0],
+  "measured_area_distortion": [1.0, 3.34, 9.37, 23.89, 57.44, 132.94, 299.53, 1438.87, 6577.65],
+  "r_pf": {
+    "uniform": [0.0, 0.915, 2.101, 3.521, 5.153, 6.961, 8.901, 12.948, 16.866],
+    "surface": [0.0, 0.211, 0.355, 0.456, 0.556, 0.683, 0.785, 0.913, 0.969],
+    "oracle_j": [0.0, 0.00000549, 0.000185, 0.00110, 0.00450, 0.0136, 0.0337, 0.120, 0.276]
+  },
+  "registered_protocol": {
+    "objectives": 3, "mesh_level": 10, "vertices": 66, "free_probes": 63, "cells": 100,
+    "surface_outer_rounds": 5, "surface_alpha": 0.2,
+    "bernstein_degree": 7, "collocation_points": 8192, "flow_steps": 32, "regularization": 1e-10,
+    "normalization_scrambles": 4, "normalization_samples_per_scramble": 8192,
+    "cell_mass_scrambles": 4, "cell_mass_samples_per_cell": 32,
+    "diagnostic_samples": 32768, "secondary_reference_samples": 65536,
+    "seed": 7, "uncertainty_multiplier": 4
+  },
+  "usage": "Use for the existing manuscript kappa text and figure. Do not merge with fresh deterministic-subdivision runs or use Oracle-J as a general competitor."
+}
