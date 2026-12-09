@@ -1,0 +1,12 @@
+benchmark: mogym_pf_area_reference
+tag: fruit-m6-pf-area-reference-v35
+implementation_status: manuscript_exact_reference
+output_root: results/mogym_v35/references
+environment: fruit_tree
+gamma: 0.999
+beta: 0.5
+tolerance: 1.0e-11
+samples_per_scramble: 2048
+scrambles: 4
+seed: 7
+workers: 8

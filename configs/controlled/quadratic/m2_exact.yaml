@@ -1,0 +1,13 @@
+benchmark: quadratic_ls
+implementation_status: first_party_official_in_development
+provenance: "Analytic exact-inner reference matched to the M=2 quadratic inexact sweep."
+tag: quadratic-m2-exact-v1
+free_probes: 30
+delta: 0.01
+rounds: 20
+alpha: 0.2
+grid_size: 8193
+inner_steps: null
+comparison:
+  protocol: matched_count_exact_reference
+  methods: [uniform, surface]

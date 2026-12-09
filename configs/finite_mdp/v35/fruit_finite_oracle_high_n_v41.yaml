@@ -1,0 +1,20 @@
+benchmark: fruit_tree_finite_oracle_high_n
+tag: fruit-m6-finite-oracle-high-n-refined-v41
+implementation_status: refined finite returned-policy resolution diagnostic; no continuous-map certificate
+output_root: results/mogym_v35/finite_oracle_high_n_refined
+seed: 89
+gamma: 0.999
+beta: 0.5
+alpha: 0.3
+rounds: 30
+partitions: [8, 10]
+oracle_power: 18
+evaluation_power: 19
+evaluation_scrambles: 4
+batch_size: 4096
+frozen_reference_artifact: results/mogym_v35/references/fruit_tree/m6/20260917T030209222548Z-fruit-m6-pf-area-reference-v35/reference.npz
+sliced:
+  iterations: 60
+  directions_per_iteration: 8
+  step_size: 0.6
+  device: cuda

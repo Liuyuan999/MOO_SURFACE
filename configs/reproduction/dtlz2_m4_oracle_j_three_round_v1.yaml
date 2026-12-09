@@ -1,0 +1,30 @@
+tag: dtlz2-m4-oracle-j-three-round-v1
+implementation_status: exact_density_finite_transport_control
+artifact_namespace: controlled_e2_m4_oracle_j_three_round_v1
+partition_levels: [3, 4, 5, 6]
+seed: 7
+delta: 0.02
+rounds: 3
+alpha: 1.0
+normalization_samples: 262144
+certificate_samples: [32, 64]
+exact_j_samples_per_cell: 64
+protocol:
+  role: matched_oracle_j_control_for_three_round_m4_rate_study
+  density: analytic_dtlz2_area_density
+  reconstruction: none
+  density_cache: none
+  reference_mesh: equal_volume_freudenthal
+  map_application: each_round_from_fixed_reference_no_composition
+  note: alpha_is_recorded_for_matching_but_has_no_effect_on_exact_fixed_density
+transport:
+  degree: 7
+  collocation_points: 32768
+  collocation_scheme: face_enriched_s4
+  enforce_s4: true
+  linear_solver: column_scaled_lsqr
+  lsqr_atol: 1.0e-12
+  lsqr_btol: 1.0e-12
+  flow_steps: 96
+  regularization: 1.0e-10
+  batch_size: 65536

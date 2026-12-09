@@ -1,0 +1,30 @@
+benchmark: mogym_method
+tag: fruit-m6-uniform-seed7-v35
+implementation_status: manuscript_exact_seed7_preliminary
+output_root: results/mogym_v35/methods
+method: uniform
+environment: fruit_tree
+seed: 7
+gamma: 0.999
+beta: 0.5
+tolerance: 1.0e-11
+returned_count: 56
+reference_artifact: results/mogym_v35/references/fruit_tree/m6/20260917T030209222548Z-fruit-m6-pf-area-reference-v35/reference.npz
+surface:
+  partitions: 3
+  rounds: 30
+  alpha: 0.3
+  delta: 0.0
+  reconstruction_stencil: 42
+  reconstruction_support_multiple: 3.0
+  density_cache_points: 2048
+  transport:
+    backend: torch
+    device: cuda
+    batch_size: 8192
+    degree: 3
+    collocation_points: 1024
+    flow_steps: 32
+    regularization: 1.0e-10
+    certificate_samples_low: 16
+    certificate_samples_high: 32

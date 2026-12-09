@@ -1,0 +1,31 @@
+benchmark: dtlz2_m3
+implementation_status: manuscript_protocol_reproduction_pending_component_analysis
+provenance: "One-round exact-inner M=3 rate reproduction; chart-C1 and reconstructed-density-C0 are computed from the immutable run/config in post-analysis."
+tag: manuscript-dtlz2-m3-rate-v1
+mesh_level: [4, 6, 8, 12, 16]
+delta: 0.01
+rounds: 1
+alpha: 1.0
+reconstruction_stencil: 18
+reconstruction_support_multiple: 3.0
+inner_steps: null
+transport:
+  kind: bernstein_moser
+  degree: 12
+  collocation_points: 131072
+  flow_steps: 144
+  regularization: 1.0e-10
+  certificate_subdivisions: 6
+density_cache_level: 100
+evaluation:
+  analytic_density_quadrature_order: 64
+  density_error_level: 200
+  reconstruction_error_level: 80
+  independent_curved_cell: required
+  reconstruction_component_metrics: true
+  curved_cell_subdivisions: [8, 16]
+  trajectory_curved_cell_subdivision: 8
+  reference_seed: 27007
+comparison:
+  protocol: manuscript_rate_reproduction
+  methods: [surface]

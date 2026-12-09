@@ -1,0 +1,27 @@
+benchmark: transport_ablation_nd
+implementation_status: m6_transport_analytic_density_diagnostic_not_production
+tag: m6-exact-density-transport-diagnostic-v1
+output_root: results
+objectives: 6
+partitions: 3
+delta: 0.01
+seed: 62007
+device: cuda
+normalization_samples: 32768
+certificate_samples: [32, 64]
+scenarios:
+  - {id: dtlz2, kind: dtlz2, role: selection, seed_offset: 0}
+  - {id: radial-k1, kind: radial, kappa: 1.0, role: selection, seed_offset: 10}
+  - {id: radial-k2, kind: radial, kappa: 2.0, role: selection, seed_offset: 20}
+  - {id: radial-k3-stress, kind: radial, kappa: 3.0, role: stress, seed_offset: 30}
+variants:
+  - {id: coarse, degree: 3, collocation_points: 1024, flow_steps: 32, regularization: 1.0e-10, batch_size: 8192}
+  - {id: refined, degree: 4, collocation_points: 4096, flow_steps: 64, regularization: 1.0e-10, batch_size: 8192}
+thresholds:
+  density_normalization_disagreement: 0.02
+  minimum_orientation_ratio: 0.01
+  maximum_face_drift: 1.0e-9
+  maximum_cell_condition: 30.0
+  heldout_divergence_error: 0.75
+  independent_mass_residual_high: 0.25
+  mass_refinement_disagreement: 0.15

@@ -1,0 +1,13 @@
+package: mo-gymnasium
+version: 1.3.2
+status: official_dependency_available
+environments:
+  deep_sea_treasure: deep-sea-treasure-v0
+  resource_gathering: resource-gathering-v0
+  fruit_tree: fruit-tree-v0
+  minecart: minecart-v0
+  water_reservoir: water-reservoir-v0
+not_implemented:
+  - KL-regularized soft-value scalarized solver
+  - common-solver SURFACE/Uniform policy runner
+  - PPO adapter with five-seed accounting

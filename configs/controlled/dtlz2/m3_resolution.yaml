@@ -1,0 +1,25 @@
+benchmark: dtlz2_m3
+implementation_status: first_party_official_in_development
+provenance: "First-party official SURFACE implementation; numerical choices are frozen below."
+mesh_level: [4, 6, 8, 12, 16]
+delta: 0.01
+rounds: 20
+alpha: 0.2
+transport:
+  kind: bernstein_moser
+  degree: 10
+  collocation_points: 65536
+  flow_steps: 96
+  regularization: 1.0e-10
+  certificate_subdivisions: 4
+density_cache_level: 100
+evaluation:
+  analytic_density_quadrature_order: 64
+  density_error_level: 200
+  independent_curved_cell: required
+  curved_cell_subdivisions: [8, 16]
+  trajectory_curved_cell_subdivision: 8
+  reference_seed: 27007
+comparison:
+  protocol: matched_count
+  methods: [uniform, surface]

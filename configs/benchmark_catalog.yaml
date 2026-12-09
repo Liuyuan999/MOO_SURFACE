@@ -1,0 +1,14 @@
+# Inventory only. Individual runnable configurations must reference a pinned
+# source/environment manifest. blocked_external tasks must not run.
+faithfulness:
+  policy: official_source_first
+  fallback: paper_based_reimplementation_with_prominent_warning
+controlled:
+  - dtlz2
+  - radial
+  - quadratic_ls
+synthetic: [zdt1, zdt2, zdt3, zdt4, zdt6, dtlz1, dtlz2, dtlz3, dtlz4, dtlz5, dtlz6, dtlz7]
+engineering: [re21, re22, re33, re37, re41, re42]
+mogym: [deep_sea_treasure, resource_gathering, fruit_tree]
+continuous_rl: [minecart, water_reservoir]
+fairness: [adult, compas]

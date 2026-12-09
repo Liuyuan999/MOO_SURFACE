@@ -1,0 +1,52 @@
+# One-cell preflight for all newly integrated methods. Not a benchmark result.
+benchmark: priority_integration_check
+implementation_status: integration_smoke_not_reportable
+tag: priority-integration-check
+output_root: results
+require_complete_catalog: false
+fail_on_algorithm_error: true
+methods: [deagng, lmpfe, moead_awa, subset, umod, uniform, surface]
+seeds: [0]
+external_sources: {platemo: external/PlatEMO, gahss: external/GAHSS}
+reference_partitions: {"2": 7, "3": 5, "4": 4}
+evaluation_budgets: {"2": 32, "3": 42, "4": 70}
+platemo:
+  population_sizes: {"2": 100, "3": 100, "4": 100}
+  evaluation_budgets: {"2": 300, "3": 300, "4": 300}
+operators:
+  sbx_probability: 0.5
+  sbx_eta: 20.0
+  offspring: 2
+  pm_probability: 0.9
+  pm_eta: 20.0
+  moead_neighbors: 3
+  moead_neighbor_mating_probability: 0.3
+umod:
+  update_interval_generations: 2
+  pfl_training_epochs: 2
+  preference_update_steps: 2
+  pfl_learning_rate: 0.001
+  preference_learning_rate: 0.001
+subset:
+  reference_multiplier: 1.1
+  candidate_partitions: {"2": 15, "3": 7, "4": 5}
+  candidate_evaluation_budgets: {"2": 32, "3": 72, "4": 112}
+shared_scalarized:
+  delta: 0.01
+  rounds: 1
+  alpha: 0.05
+  cache_level: 4
+  reconstruction_stencil: 12
+  inverse_cdf_grid_size: 257
+  solver:
+    reference_point_by_dimension:
+      "2": [0.0, 0.0]
+      "3": [0.0, 0.0, 0.0]
+      "4": [0.0, 0.0, 0.0, 0.0]
+    differential_evolution_maxiter: 1
+    differential_evolution_popsize: 2
+    local_maxiter: 50
+    tolerance: 1.0e-6
+  transport: {degree: 3, collocation_points: 128, flow_steps: 8, certificate_subdivisions: 1}
+problems:
+  - {name: zdt1, objectives: [2], decision_variables: 10}

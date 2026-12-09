@@ -1,0 +1,29 @@
+benchmark: mogym_method
+tag: resource-m3-surface-seed7-v35
+implementation_status: manuscript_exact_seed7_preliminary
+output_root: results/mogym_v35/methods
+method: surface
+environment: resource_gathering
+seed: 7
+gamma: 0.999
+beta: 0.5
+tolerance: 1.0e-11
+returned_count: 21
+reference_artifact: results/mogym_v35/references/resource_gathering/m3/20260917T030209108011Z-resource-m3-pf-area-reference-v35/reference.npz
+surface:
+  partitions: 5
+  rounds: 30
+  alpha: 0.3
+  delta: 0.0
+  cache_level: 20
+  reconstruction_stencil: 18
+  reconstruction_support_multiple: 3.0
+  transport:
+    backend: torch
+    device: cuda
+    batch_size: 65536
+    degree: 7
+    collocation_points: 8192
+    flow_steps: 48
+    regularization: 1.0e-10
+    certificate_subdivisions: 4

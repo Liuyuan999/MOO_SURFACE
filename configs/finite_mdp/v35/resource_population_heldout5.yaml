@@ -1,0 +1,40 @@
+benchmark: mogym_robustness
+tag: resource-m3-heldout5-population-v35
+implementation_status: heldout_five_seed_common_policy_objective_robustness
+output_root: results/mogym_v35/methods
+environment: resource_gathering
+seed: 7
+methods: [umod, moead, nsga3, smsemoa, moead_awa]
+seeds: [401, 503, 607, 709, 811]
+campaign_output_root: results/mogym_v35/robustness/_campaigns
+gamma: 0.999
+beta: 0.5
+tolerance: 1.0e-11
+returned_count: 21
+reference_artifact: results/mogym_v35/references/resource_gathering/m3/20260917T030209108011Z-resource-m3-pf-area-reference-v35/reference.npz
+surface:
+  partitions: 5
+  rounds: 30
+  alpha: 0.3
+  delta: 0.0
+population:
+  population_size: 21
+  evaluation_budget: 126000
+  logit_bound: 6.0
+  device: cuda
+  batch_size: 256
+  n_neighbors: 3
+  neighbor_mating_probability: 0.3
+  crossover_probability: 0.5
+  crossover_eta: 20.0
+  crossover_offspring: 2
+  mutation_probability: 0.9
+  mutation_eta: 20.0
+umod:
+  update_interval_generations: 20
+  pfl_training_epochs: 1000
+  preference_update_steps: 1000
+  pfl_learning_rate: 1.0e-3
+  preference_learning_rate: 1.0e-3
+  weight_epsilon: 1.0e-4
+  wall_limit_seconds: 1800

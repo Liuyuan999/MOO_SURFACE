@@ -1,0 +1,81 @@
+benchmark: zdt_dtlz_heldout5_m3
+implementation_status: heldout_five_seed_pilot_not_reportable
+tag: zdt-dtlz-heldout5-m3-paper-budget
+artifact_namespace: heldout_five_seed_pilot
+cell_status: heldout_pilot_passed_not_reportable
+blocked_status: heldout_pilot_blocked
+failed_status: heldout_pilot_failed
+output_root: results
+require_complete_catalog: false
+fail_on_algorithm_error: true
+methods: [deagng, lmpfe, subset, nsga3, smsemoa, moead, moead_awa, umod, uniform, surface]
+seeds: [401, 503, 607, 709, 811]
+protocol:
+  seed_ledger: configs/selection/HELDOUT_FIVE_SEED_PILOT.md
+  role: heldout_five_seed_pilot
+  development_seeds_excluded: [101, 211, 307]
+  final_claim_status: not_reportable_baseline_fidelity_open
+external_sources:
+  platemo: external/PlatEMO
+  gahss: external/GAHSS
+reference_partitions: {"3": 5}
+reference_front_partitions: 64
+evaluation_budgets: {"3": 126000}
+evaluation:
+  pf_area_native_resolution_low: 8
+  pf_area_native_resolution_high: 16
+  pf_area_voronoi_samples_low: 8192
+  pf_area_voronoi_samples_high: 32768
+platemo:
+  population_sizes: {"3": 21}
+  evaluation_budgets: {"3": 126000}
+operators:
+  sbx_probability: 0.5
+  sbx_eta: 20.0
+  offspring: 2
+  pm_probability: 0.9
+  pm_eta: 20.0
+  moead_neighbors: 3
+  moead_neighbor_mating_probability: 0.3
+umod:
+  update_interval_generations: 20
+  pfl_training_epochs: 200
+  preference_update_steps: 200
+  pfl_learning_rate: 0.001
+  preference_learning_rate: 0.001
+subset:
+  reference_multiplier: 1.1
+  candidate_partitions: {"3": 10}
+  candidate_evaluation_budgets: {"3": 126000}
+shared_scalarized:
+  delta: 0.01
+  rounds: 10
+  alpha: 0.2
+  cache_level: 50
+  reconstruction_stencil: 21
+  reconstruction_support_multiple: 3.0
+  inverse_cdf_grid_size: 4097
+  convergence_calibration:
+    source: results/convergence_calibration/_analysis/20260915-m3-alpha-selection-v1/summary.json
+    plateau_round_max: 3
+    practical_time_limit_seconds: 60
+  solver:
+    reference_point_by_dimension:
+      "3": [0.0, 0.0, 0.0]
+    differential_evolution_maxiter: 20
+    differential_evolution_popsize: 8
+    local_maxiter: 300
+    tolerance: 1.0e-8
+  transport:
+    backend: torch
+    device: cuda
+    batch_size: 65536
+    degree: 12
+    collocation_points: 131072
+    flow_steps: 144
+    certificate_subdivisions: 6
+problems:
+  - {name: dtlz1, objectives: [3], decision_variables: 10}
+  - {name: dtlz2, objectives: [3], decision_variables: 10}
+  - {name: dtlz3, objectives: [3], decision_variables: 10}
+  - {name: dtlz4, objectives: [3], decision_variables: 10}

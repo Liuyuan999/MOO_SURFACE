@@ -1,0 +1,25 @@
+benchmark: fruit_tree_finite_oracle_design
+tag: fruit-m6-finite-oracle-design-p6-nohv-v39
+implementation_status: finite returned-policy diagnostic; exact 6d HV explicitly omitted
+output_root: results/mogym_v35/finite_oracle_design
+seed: 79
+gamma: 0.999
+beta: 0.5
+alpha: 0.3
+rounds: 30
+partitions: [6]
+oracle_power: 14
+evaluation_power: 14
+evaluation_scrambles: 4
+compute_hypervolume_max_returned_count: 252
+methods: [uniform, sliced_rearrangement, balanced_sinkhorn]
+sliced:
+  iterations: 60
+  directions_per_iteration: 24
+  step_size: 0.6
+balanced_sinkhorn:
+  outer_iterations: 40
+  sinkhorn_iterations: 240
+  entropy_factors: [0.1, 0.05, 0.02, 0.01, 0.005]
+  damping: 0.8
+  device: cuda

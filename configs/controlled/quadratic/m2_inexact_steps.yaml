@@ -1,0 +1,13 @@
+benchmark: quadratic_ls
+implementation_status: first_party_official_in_development
+provenance: "First-party M=2 strongly-convex quadratic control with declared zero initialization."
+tag: quadratic-m2-inexact-steps-v1
+free_probes: 30
+delta: 0.01
+rounds: 20
+alpha: 0.2
+grid_size: 8193
+inner_steps: [1, 2, 4, 8, 16]
+comparison:
+  protocol: matched_count
+  methods: [uniform, surface]

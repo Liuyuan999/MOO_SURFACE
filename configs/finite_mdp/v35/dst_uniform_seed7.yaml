@@ -1,0 +1,22 @@
+benchmark: mogym_method
+tag: dst-m2-uniform-seed7-v35
+implementation_status: manuscript_exact_seed7_preliminary
+output_root: results/mogym_v35/methods
+method: uniform
+environment: deep_sea_treasure
+seed: 7
+gamma: 0.999
+beta: 1.5
+tolerance: 1.0e-11
+returned_count: 16
+reference_artifact: results/mogym_v35/references/deep_sea_treasure/m2/20260917T030046732112Z-dst-m2-pf-area-reference-v35/reference.npz
+surface:
+  partitions: 15
+  rounds: 30
+  alpha: 0.3
+  delta: 0.0
+  inverse_cdf_grid_size: 4097
+  reconstruction_stencil: 18
+  transport:
+    backend: torch
+    device: cuda

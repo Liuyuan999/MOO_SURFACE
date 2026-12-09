@@ -1,0 +1,61 @@
+benchmark: zdt_dtlz_pf_area_reproduction_m4
+implementation_status: development_pf_area_reproduction_not_reportable
+tag: zdt-dtlz-pf-area-m4-alpha0.2-rounds10-cuda
+artifact_namespace: pf_area_reproduction
+cell_status: pf_area_reproduction_passed_not_reportable
+blocked_status: pf_area_reproduction_blocked
+failed_status: pf_area_reproduction_failed
+output_root: results
+require_complete_catalog: false
+fail_on_algorithm_error: true
+prerequisite_decisions:
+  - path: results/benchmark_development/_combined/20260916-zdt-dtlz-development-m4-v2-alpha0.2-rounds10/analysis/launch_decision.json
+    required_status: approved
+methods: [uniform, surface]
+seeds: [101, 211, 307]
+reference_partitions: {"4": 4}
+reference_front_partitions: 32
+evaluation_budgets: {"4": 35000}
+evaluation:
+  pf_area_native_resolution_low: 6
+  pf_area_native_resolution_high: 8
+  pf_area_voronoi_samples_low: 8192
+  pf_area_voronoi_samples_high: 32768
+shared_scalarized:
+  delta: 0.01
+  rounds: 10
+  alpha: 0.2
+  cache_level: 32
+  reconstruction_stencil: 21
+  reconstruction_support_multiple: 3.0
+  inverse_cdf_grid_size: 4097
+  convergence_calibration:
+    source: results/convergence_calibration/_analysis/20260916-m4-alpha-selection-v2/summary.json
+    plateau_round_max: 3
+    safe_time_limit_seconds_measured: 44.37551385140978
+    practical_time_limit_seconds: 120
+    hardware: NVIDIA A100-SXM4-40GB
+  solver:
+    reference_point_by_dimension:
+      "4": [0.0, 0.0, 0.0, 0.0]
+    differential_evolution_maxiter: 0
+    differential_evolution_popsize: 1
+    local_maxiter: 300
+    tolerance: 1.0e-8
+    parallel_workers: 8
+  transport:
+    backend: torch
+    device: cuda
+    batch_size: 65536
+    degree: 12
+    collocation_points: 65536
+    flow_steps: 160
+    regularization: 1.0e-10
+    certificate_subdivisions: 6
+    certificate_samples_low: 16
+    certificate_samples_high: 32
+problems:
+  - {name: dtlz1, objectives: [4], decision_variables: 10}
+  - {name: dtlz2, objectives: [4], decision_variables: 10}
+  - {name: dtlz3, objectives: [4], decision_variables: 10}
+  - {name: dtlz4, objectives: [4], decision_variables: 10}

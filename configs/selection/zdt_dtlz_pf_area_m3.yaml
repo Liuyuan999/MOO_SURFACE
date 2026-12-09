@@ -1,0 +1,49 @@
+benchmark: zdt_dtlz_pf_area_reproduction_m3
+implementation_status: development_pf_area_reproduction_not_reportable
+tag: zdt-dtlz-pf-area-m3-alpha0.2-rounds10
+artifact_namespace: pf_area_reproduction
+cell_status: pf_area_reproduction_passed_not_reportable
+blocked_status: pf_area_reproduction_blocked
+failed_status: pf_area_reproduction_failed
+output_root: results
+require_complete_catalog: false
+fail_on_algorithm_error: true
+methods: [uniform, surface]
+seeds: [101, 211, 307]
+reference_partitions: {"3": 5}
+reference_front_partitions: 32
+evaluation_budgets: {"3": 12600}
+evaluation:
+  pf_area_native_resolution_low: 8
+  pf_area_native_resolution_high: 16
+  pf_area_voronoi_samples_low: 8192
+  pf_area_voronoi_samples_high: 32768
+shared_scalarized:
+  delta: 0.01
+  rounds: 10
+  alpha: 0.2
+  cache_level: 50
+  reconstruction_stencil: 21
+  reconstruction_support_multiple: 3.0
+  inverse_cdf_grid_size: 4097
+  solver:
+    reference_point_by_dimension:
+      "3": [0.0, 0.0, 0.0]
+    differential_evolution_maxiter: 20
+    differential_evolution_popsize: 8
+    local_maxiter: 300
+    tolerance: 1.0e-8
+  transport:
+    backend: torch
+    device: cuda
+    batch_size: 65536
+    degree: 12
+    collocation_points: 131072
+    flow_steps: 144
+    regularization: 1.0e-10
+    certificate_subdivisions: 6
+problems:
+  - {name: dtlz1, objectives: [3], decision_variables: 10}
+  - {name: dtlz2, objectives: [3], decision_variables: 10}
+  - {name: dtlz3, objectives: [3], decision_variables: 10}
+  - {name: dtlz4, objectives: [3], decision_variables: 10}

@@ -1,0 +1,39 @@
+schema_version: mogym-larger-n-v35-config
+source: anonymous-supplement
+hv_surface: dropped
+seed: 7
+optimizer_seeds: [7]
+alpha: 0.3
+rounds: 30
+tasks:
+  dst:
+    level: 15
+    returned_count: 16
+    nfe: 64000
+    environment_id: deep-sea-treasure-concave-v0
+    gamma: 0.999
+    beta: 1.5
+  resource:
+    level: 5
+    returned_count: 21
+    nfe: 126000
+    environment_id: resource-gathering-v0
+    gamma: 0.999
+    beta: 0.5
+  fruit:
+    level: 3
+    returned_count: 56
+    nfe: 126000
+    environment_id: fruit-tree-v0
+    gamma: 0.999
+    beta: 0.5
+methods:
+  - SURFACE
+  - Uniform
+  - UMOD
+  - MOEA/D
+  - NSGA-III
+  - SMS-EMOA
+  - MOEA/D-AWA
+umod_logit_bound: 6.0
+umod_wall_limit_seconds: 1800

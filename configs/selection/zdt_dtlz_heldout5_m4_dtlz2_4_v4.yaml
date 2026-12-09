@@ -1,0 +1,95 @@
+benchmark: zdt_dtlz_heldout5_m4_dtlz2_4
+implementation_status: heldout_five_seed_pilot_not_reportable
+tag: dtlz2-4-heldout5-m4-paper-budget-v4-immutable-source-snapshot
+artifact_namespace: heldout_five_seed_pilot
+cell_status: heldout_pilot_passed_not_reportable
+blocked_status: heldout_pilot_blocked
+failed_status: heldout_pilot_failed
+output_root: results
+require_complete_catalog: false
+fail_on_algorithm_error: true
+methods: [deagng, lmpfe, subset, nsga3, smsemoa, moead, moead_awa, umod, uniform, surface]
+seeds: [401, 503, 607, 709, 811]
+protocol:
+  seed_ledger: configs/selection/HELDOUT_FIVE_SEED_PILOT.md
+  role: heldout_five_seed_pilot
+  development_seeds_excluded: [101, 211, 307]
+  final_claim_status: not_reportable_baseline_fidelity_open
+  dtlz1_role: completed_flat_pf_null_control_excluded_from_competitive_campaign
+  supersedes_scope_job: 1923951
+  source_execution: slurm_local_immutable_snapshot
+  superseded_source_hashes:
+    - 1dab506fc0e978f77d3113439e19395252fcbc47e1933dca60e8e10fcabcd733
+    - f301e67b07d15627b7d52030e9d5cfca21a8c2cabda61a7f194c806567539888
+prerequisite_decisions:
+  - path: results/benchmark_development/_combined/20260916-zdt-dtlz-development-m4-v2-alpha0.2-rounds10/analysis/launch_decision.json
+    required_status: approved
+external_sources:
+  platemo: external/PlatEMO
+  gahss: external/GAHSS
+reference_partitions: {"4": 4}
+reference_front_partitions: 64
+evaluation_budgets: {"4": 350000}
+evaluation:
+  pf_area_native_resolution_low: 8
+  pf_area_native_resolution_high: 16
+  pf_area_voronoi_samples_low: 8192
+  pf_area_voronoi_samples_high: 32768
+platemo:
+  population_sizes: {"4": 35}
+  evaluation_budgets: {"4": 350000}
+operators:
+  sbx_probability: 0.5
+  sbx_eta: 20.0
+  offspring: 2
+  pm_probability: 0.9
+  pm_eta: 20.0
+  moead_neighbors: 3
+  moead_neighbor_mating_probability: 0.3
+umod:
+  update_interval_generations: 20
+  pfl_training_epochs: 200
+  preference_update_steps: 200
+  pfl_learning_rate: 0.001
+  preference_learning_rate: 0.001
+subset:
+  reference_multiplier: 1.1
+  candidate_partitions: {"4": 7}
+  candidate_evaluation_budgets: {"4": 350000}
+shared_scalarized:
+  delta: 0.01
+  rounds: 10
+  alpha: 0.2
+  cache_level: 32
+  reconstruction_stencil: 21
+  reconstruction_support_multiple: 3.0
+  inverse_cdf_grid_size: 4097
+  convergence_calibration:
+    source: results/convergence_calibration/_analysis/20260916-m4-alpha-selection-v2/summary.json
+    plateau_round_max: 3
+    safe_time_limit_seconds_measured: 44.37551385140978
+    practical_time_limit_seconds: 120
+    hardware: NVIDIA A100-SXM4-40GB
+  solver:
+    reference_point_by_dimension:
+      "4": [0.0, 0.0, 0.0, 0.0]
+    differential_evolution_maxiter: 0
+    differential_evolution_popsize: 1
+    local_maxiter: 300
+    tolerance: 1.0e-8
+    parallel_workers: 8
+  transport:
+    backend: torch
+    device: cuda
+    batch_size: 65536
+    degree: 12
+    collocation_points: 65536
+    flow_steps: 160
+    regularization: 1.0e-10
+    certificate_subdivisions: 6
+    certificate_samples_low: 16
+    certificate_samples_high: 32
+problems:
+  - {name: dtlz2, objectives: [4], decision_variables: 10}
+  - {name: dtlz3, objectives: [4], decision_variables: 10}
+  - {name: dtlz4, objectives: [4], decision_variables: 10}

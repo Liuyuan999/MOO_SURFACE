@@ -1,0 +1,19 @@
+package: pymoo
+version: 0.6.1.1
+status: official_dependency_available
+problems:
+  zdt: [zdt1, zdt2, zdt3, zdt4, zdt6]
+  dtlz: [dtlz1, dtlz2, dtlz3, dtlz4, dtlz5, dtlz6, dtlz7]
+implemented:
+  - canonical objective-problem adapter
+  - MOEA/D, NSGA-III, and SMS-EMOA integration-smoke runner
+  - shared full-ray Tchebysheff solver for Uniform and SURFACE
+  - general Uniform and M=2/M=3 SURFACE integration paths
+  - source-locked PlatEMO DEA-GNG, LMPFE, and MOEA/D-AWA adapters
+  - source-locked GAHSS Subset adapter with explicit candidate pool
+  - paper-described UMOD reconduction with retained update history
+not_implemented:
+  - manuscript M=4 general SURFACE geometry and transport
+  - shared reference metrics and frozen final protocol
+  - final UMOD supplement/source reconciliation
+  - paper-exact Subset candidate-front protocol

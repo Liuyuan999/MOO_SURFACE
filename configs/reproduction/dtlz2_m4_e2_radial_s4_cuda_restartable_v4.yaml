@@ -1,0 +1,73 @@
+benchmark: dtlz2_m4_e2
+implementation_status: conditional_m4_e2_radial_s4_validation
+tag: dtlz2-m4-e2-radial-s4-cuda-restartable-v4
+artifact_namespace: controlled_e2_m4_radial_s4_v4
+cell_status: controlled_m4_e2_radial_s4_passed_not_reportable
+blocked_status: controlled_m4_e2_radial_s4_blocked
+failed_status: controlled_m4_e2_radial_s4_failed
+runtime:
+  round_checkpointing: true
+  resume: true
+  heartbeat_seconds: 60
+  checkpoint_root: results/controlled_e2_m4_radial_s4_v4/_checkpoints
+output_root: results
+require_complete_catalog: false
+fail_on_algorithm_error: true
+methods: [surface]
+seeds: [101]
+partition_levels: [2, 3, 4, 5, 6]
+reference_front_partitions: 64
+evaluation_budgets: {"4": 35000}
+protocol:
+  role: conditional_e2_m4_radial_s4_end_to_end_ladder
+  exact_inner_solver: analytic_global_full_ray_dtlz2
+  density_representation: direct_continuous_reconstruction
+  reconstruction: reciprocal_ray_radial_s4_wendland_p2
+  transport_backend: degree7_s4_equivariant_bernstein_moser
+  launch_gate: corrected_identity_and_oracle_j_ladders
+  development_seed_only: true
+evaluation:
+  pf_area_native_resolution_low: 6
+  pf_area_native_resolution_high: 8
+  pf_area_voronoi_samples_low: 4096
+  pf_area_voronoi_samples_high: 16384
+  reconstruction_component_samples: 8192
+  reconstruction_component_seed: 48007
+  analytic_density_normalization_samples: 32768
+shared_scalarized:
+  delta: 0.01
+  rounds: 10
+  alpha: 0.2
+  density_representation: continuous_reconstruction
+  density_normalization_samples: 32768
+  cache_level: 32
+  reconstruction_stencil: 21
+  reconstruction_kind: radial_s4
+  reconstruction_support_multiple: 3.0
+  inverse_cdf_grid_size: 4097
+  solver:
+    reference_point_by_dimension:
+      "4": [0.0, 0.0, 0.0, 0.0]
+    differential_evolution_maxiter: 0
+    differential_evolution_popsize: 1
+    local_maxiter: 300
+    tolerance: 1.0e-8
+    parallel_workers: 8
+  transport:
+    backend: torch
+    device: cuda
+    batch_size: 65536
+    degree: 7
+    collocation_points: 32768
+    collocation_scheme: face_enriched_s4
+    enforce_s4: true
+    linear_solver: column_scaled_lsqr
+    lsqr_atol: 1.0e-12
+    lsqr_btol: 1.0e-12
+    flow_steps: 96
+    regularization: 1.0e-10
+    certificate_subdivisions: 6
+    certificate_samples_low: 16
+    certificate_samples_high: 32
+problems:
+  - {name: dtlz2, objectives: [4], decision_variables: 10}

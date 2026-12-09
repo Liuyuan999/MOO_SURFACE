@@ -1,0 +1,31 @@
+benchmark: dtlz2_m3
+implementation_status: manuscript_protocol_reproduction_pending_validation
+provenance: "Reproduction of the manuscript M=3, N=25, T=20 damping table using the registered current implementation and explicit flat-simplex metric."
+tag: manuscript-dtlz2-m3-damping-v1
+mesh_level: 6
+free_probes: 25
+delta: 0.01
+rounds: 20
+alpha: [0.1, 0.2, 0.3, 0.4, 0.5]
+reconstruction_stencil: 18
+reconstruction_support_multiple: 3.0
+inner_steps: null
+transport:
+  kind: bernstein_moser
+  degree: 10
+  collocation_points: 65536
+  flow_steps: 96
+  regularization: 1.0e-10
+  certificate_subdivisions: 4
+density_cache_level: 100
+evaluation:
+  analytic_density_quadrature_order: 64
+  density_error_level: 200
+  independent_curved_cell: required
+  curved_cell_subdivisions: [8, 16]
+  trajectory_curved_cell_subdivision: 8
+  flat_simplex_residual: required
+  reference_seed: 27007
+comparison:
+  protocol: manuscript_damping_reproduction
+  methods: [surface]
